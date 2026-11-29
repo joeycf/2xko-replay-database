@@ -1,25 +1,25 @@
 # 2XKO replay parse report
 
-_Generated 2026-11-28T15:34:20.589Z._
+_Generated 2026-11-29T15:36:26.897Z._
 
 ## Summary
-- Total videos: **7140**
-- High confidence: **7111**  ·  Low confidence: **19**  ·  Manual (hand-authored): **10**
-- Newly discovered players (auto-added to `players.json`): **1**
-- Fill rates — season: **95.8%** · patchVersion: **95.6%** · patch label: **19.4%** · fuse: **99.0%**
+- Total videos: **7145**
+- High confidence: **7116**  ·  Low confidence: **19**  ·  Manual (hand-authored): **10**
+- Newly discovered players (auto-added to `players.json`): **0**
+- Fill rates — season: **95.8%** · patchVersion: **95.6%** · patch label: **19.5%** · fuse: **98.9%**
 - Season derivation (date-authoritative) — boundary-graced: **6** · stale description labels overridden: **646**
 
 ## Records by source
 
 | source | records | mode |
 |---|---|---|
-| `bestReplays` | 2851 | fetched |
-| `highLevel` | 2053 | fetched |
+| `bestReplays` | 2855 | fetched |
+| `highLevel` | 2054 | fetched |
 | `proReplays` | 1317 | carried (frozen) |
 | `replayTheater` | 888 | carried (pull found no new tournament entries) |
 | `evoEvents` | 21 | fetched |
 | `manual` | 10 | hand-authored |
-| **Σ** | **7140** | |
+| **Σ** | **7145** | |
 
 ## Frozen channels (1)
 _Not fetched. Their committed records are carried forward and still receive fuse detections and `overrides.json` verdicts. Pruning one requires editing `frozen.records` in `scripts/channels.ts`._
@@ -115,12 +115,10 @@ _Hand-authored in `data/manual-videos.json` — never parse failures. Entries wi
 | `VklFg7dEoSQ` | proReplays | carried from a frozen channel — original parse reasons not retained | Justin Wong (Blitzcranck-Vi) vs Mega20xx (Ekko-Vi) ▰ 2XKO Pro level replays |
 | `KtljpBCtoko@4191` | replayTheater | carried from the index source — original parse reasons not retained | 2XKO ▰ Vincentdabaddie (Juggernaut Illaoi) vs Dragoon (Yasuo / Ahri) ▰ ParagOnline #1 |
 
-## Newly discovered players (1)
+## Newly discovered players (0)
 _Auto-added to `data/players.json` with a best-guess `displayName`. Fix casing / add aliases as needed._
 
-| slug | displayName | occurrences | aliases seen |
-|---|---|---|---|
-| `daedalus` | Daedalus | 1 | daedalus |
+_None._
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
 
