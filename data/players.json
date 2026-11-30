@@ -14598,5 +14598,15 @@
         "daedalus"
       ]
     }
+  },
+  {
+    "id": "byzen",
+    "handle": "BYZEN",
+    "featured": false,
+    "extra": {
+      "aliases": [
+        "byzen"
+      ]
+    }
   }
 ]
