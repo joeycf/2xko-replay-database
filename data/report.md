@@ -1,25 +1,25 @@
 # 2XKO replay parse report
 
-_Generated 2026-12-03T07:25:46.542Z._
+_Generated 2026-12-04T14:53:56.626Z._
 
 ## Summary
-- Total videos: **7167**
-- High confidence: **7138**  ·  Low confidence: **19**  ·  Manual (hand-authored): **10**
+- Total videos: **7176**
+- High confidence: **7146**  ·  Low confidence: **20**  ·  Manual (hand-authored): **10**
 - Newly discovered players (auto-added to `players.json`): **0**
-- Fill rates — season: **95.8%** · patchVersion: **95.6%** · patch label: **19.6%** · fuse: **98.6%**
+- Fill rates — season: **95.8%** · patchVersion: **95.6%** · patch label: **19.6%** · fuse: **98.5%**
 - Season derivation (date-authoritative) — boundary-graced: **6** · stale description labels overridden: **646**
 
 ## Records by source
 
 | source | records | mode |
 |---|---|---|
-| `bestReplays` | 2869 | fetched |
-| `highLevel` | 2062 | fetched |
+| `bestReplays` | 2874 | fetched |
+| `highLevel` | 2066 | fetched |
 | `proReplays` | 1317 | carried (frozen) |
 | `replayTheater` | 888 | carried (pull found no new tournament entries) |
 | `evoEvents` | 21 | fetched |
 | `manual` | 10 | hand-authored |
-| **Σ** | **7167** | |
+| **Σ** | **7176** | |
 
 ## Frozen channels (1)
 _Not fetched. Their committed records are carried forward and still receive fuse detections and `overrides.json` verdicts. Pruning one requires editing `frozen.records` in `scripts/channels.ts`._
@@ -92,9 +92,10 @@ _Hand-authored in `data/manual-videos.json` — never parse failures. Entries wi
 | `d075s3HPm_0` | Frosty Faustings 2026 | Losers Final |  |
 | `bSJgmmHctq8` | Frosty Faustings 2026 | Grand Final |  |
 
-## Low-confidence records (19)
+## Low-confidence records (20)
 | id | channel | reason | raw title |
 |---|---|---|---|
+| `vU5z6MGmFkA` | highLevel | team right: 1 character(s) (expected 2) | 2XKO ▰ Windzero (Lux / Darius) vs ShadowX (Vi ) ▰ High Level Gameplay |
 | `Mdu9SfwlULk` | highLevel | team right: 1 character(s) (expected 2) | 2XKO ▰ Windzero (Thresh / Blitzcrank) vs Dapper Dinosaur ( Warwick ) ▰ High Level Gameplay |
 | `_ZiLJoh3KMA` | highLevel | team left: 1 character(s) (expected 2) | 2XKO ▰ Romerulez ( Warwick ) vs Poog (Lux / Jinx) ▰ High Level Gameplay |
 | `KGURPriuuoE` | highLevel | team left: 1 character(s) (expected 2) | 2XKO ▰ D.Dinosaur ( Warwick ) vs pMoney+pMoneyjr (Thresh / Blitzcrank) ▰ High Level Gameplay |
