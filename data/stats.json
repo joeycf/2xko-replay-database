@@ -1,32 +1,32 @@
 {
   "totals": {
-    "replays": 7185,
+    "replays": 7192,
     "characters": 18,
     "players": 1419,
     "byPatch": {
       "Beta": 302,
       "S0": 1942,
-      "S1": 4941
+      "S1": 4948
     },
     "withFuse": 7069
   },
   "characterUsage": {
-    "ahri": 2920,
-    "akali": 1234,
-    "blitzcrank": 1513,
-    "braum": 1277,
-    "caitlyn": 908,
-    "darius": 1738,
-    "ekko": 3655,
-    "illaoi": 2052,
-    "jinx": 1654,
-    "lux": 182,
-    "samira": 119,
-    "senna": 398,
+    "ahri": 2923,
+    "akali": 1236,
+    "blitzcrank": 1514,
+    "braum": 1279,
+    "caitlyn": 909,
+    "darius": 1741,
+    "ekko": 3659,
+    "illaoi": 2054,
+    "jinx": 1655,
+    "lux": 184,
+    "samira": 120,
+    "senna": 399,
     "sett": 75,
-    "teemo": 1424,
-    "thresh": 722,
-    "vi": 1871,
+    "teemo": 1425,
+    "thresh": 723,
+    "vi": 1872,
     "warwick": 1307,
     "yasuo": 2894
   },
@@ -56,28 +56,28 @@
       "yasuo": 973
     },
     "S1": {
-      "ahri": 2057,
-      "akali": 1234,
-      "blitzcrank": 1072,
-      "braum": 849,
-      "caitlyn": 908,
-      "darius": 1150,
-      "ekko": 2272,
-      "illaoi": 1500,
-      "jinx": 993,
-      "lux": 182,
-      "samira": 119,
-      "senna": 398,
+      "ahri": 2060,
+      "akali": 1236,
+      "blitzcrank": 1073,
+      "braum": 851,
+      "caitlyn": 909,
+      "darius": 1153,
+      "ekko": 2276,
+      "illaoi": 1502,
+      "jinx": 994,
+      "lux": 184,
+      "samira": 120,
+      "senna": 399,
       "sett": 75,
-      "teemo": 743,
-      "thresh": 722,
-      "vi": 1165,
+      "teemo": 744,
+      "thresh": 723,
+      "vi": 1166,
       "warwick": 767,
       "yasuo": 1744
     }
   },
   "pairingUsage": {
-    "ahri|akali": 490,
+    "ahri|akali": 491,
     "ahri|blitzcrank": 274,
     "ahri|braum": 72,
     "ahri|caitlyn": 233,
@@ -85,7 +85,7 @@
     "ahri|ekko": 533,
     "ahri|illaoi": 275,
     "ahri|jinx": 222,
-    "ahri|lux": 35,
+    "ahri|lux": 37,
     "ahri|samira": 15,
     "ahri|senna": 40,
     "ahri|sett": 2,
@@ -95,7 +95,7 @@
     "ahri|warwick": 41,
     "ahri|yasuo": 379,
     "akali|blitzcrank": 40,
-    "akali|braum": 19,
+    "akali|braum": 20,
     "akali|caitlyn": 139,
     "akali|darius": 11,
     "akali|ekko": 199,
@@ -112,7 +112,7 @@
     "akali|yasuo": 50,
     "blitzcrank|braum": 143,
     "blitzcrank|caitlyn": 15,
-    "blitzcrank|darius": 288,
+    "blitzcrank|darius": 289,
     "blitzcrank|ekko": 25,
     "blitzcrank|illaoi": 73,
     "blitzcrank|jinx": 58,
@@ -126,7 +126,7 @@
     "blitzcrank|warwick": 65,
     "blitzcrank|yasuo": 354,
     "braum|caitlyn": 29,
-    "braum|darius": 495,
+    "braum|darius": 496,
     "braum|ekko": 113,
     "braum|illaoi": 71,
     "braum|jinx": 58,
@@ -139,7 +139,7 @@
     "braum|warwick": 59,
     "braum|yasuo": 33,
     "caitlyn|darius": 68,
-    "caitlyn|ekko": 63,
+    "caitlyn|ekko": 64,
     "caitlyn|illaoi": 12,
     "caitlyn|jinx": 19,
     "caitlyn|lux": 2,
@@ -155,15 +155,15 @@
     "darius|illaoi": 286,
     "darius|jinx": 80,
     "darius|lux": 21,
-    "darius|samira": 25,
+    "darius|samira": 26,
     "darius|senna": 17,
     "darius|sett": 1,
     "darius|teemo": 14,
-    "darius|thresh": 12,
+    "darius|thresh": 13,
     "darius|vi": 102,
     "darius|warwick": 59,
     "darius|yasuo": 168,
-    "ekko|illaoi": 688,
+    "ekko|illaoi": 690,
     "ekko|jinx": 225,
     "ekko|lux": 18,
     "ekko|samira": 9,
@@ -171,7 +171,7 @@
     "ekko|sett": 10,
     "ekko|teemo": 321,
     "ekko|thresh": 194,
-    "ekko|vi": 431,
+    "ekko|vi": 432,
     "ekko|warwick": 191,
     "ekko|yasuo": 1026,
     "illaoi|jinx": 233,
@@ -185,7 +185,7 @@
     "illaoi|warwick": 58,
     "illaoi|yasuo": 103,
     "jinx|lux": 8,
-    "jinx|samira": 31,
+    "jinx|samira": 32,
     "jinx|senna": 45,
     "jinx|sett": 9,
     "jinx|teemo": 99,
@@ -207,7 +207,7 @@
     "samira|warwick": 1,
     "samira|yasuo": 4,
     "senna|sett": 8,
-    "senna|teemo": 16,
+    "senna|teemo": 17,
     "senna|thresh": 39,
     "senna|vi": 19,
     "senna|warwick": 5,
@@ -750,8 +750,8 @@
       "blitzcrank": 1,
       "braum": 1,
       "caitlyn": 8,
-      "ekko": 355,
-      "illaoi": 373,
+      "ekko": 357,
+      "illaoi": 375,
       "jinx": 2,
       "samira": 12,
       "teemo": 4,
@@ -2445,8 +2445,8 @@
       "darius": 1
     },
     "hikari": {
-      "ahri": 181,
-      "akali": 103,
+      "ahri": 182,
+      "akali": 104,
       "caitlyn": 3,
       "ekko": 151,
       "illaoi": 37,
@@ -2496,7 +2496,8 @@
     },
     "hoodimin": {
       "blitzcrank": 1,
-      "darius": 1
+      "darius": 2,
+      "thresh": 1
     },
     "hookganggod": {
       "blitzcrank": 1,
@@ -2741,9 +2742,9 @@
       "illaoi": 2,
       "jinx": 102,
       "samira": 8,
-      "senna": 51,
+      "senna": 52,
       "sett": 4,
-      "teemo": 226,
+      "teemo": 227,
       "thresh": 39
     },
     "inzemsonicfox": {
@@ -2838,9 +2839,9 @@
       "caitlyn": 11,
       "ekko": 15,
       "illaoi": 7,
-      "jinx": 125,
+      "jinx": 126,
       "lux": 1,
-      "samira": 21,
+      "samira": 22,
       "senna": 8,
       "teemo": 1,
       "thresh": 6,
@@ -3141,10 +3142,10 @@
       "akali": 1
     },
     "kamuisenketsu": {
-      "ahri": 41,
+      "ahri": 42,
       "caitlyn": 2,
       "ekko": 28,
-      "lux": 19
+      "lux": 20
     },
     "kaneblueriver": {
       "illaoi": 3,
@@ -3645,8 +3646,8 @@
     "lightwhisp": {
       "ahri": 1,
       "akali": 1,
-      "braum": 305,
-      "darius": 297,
+      "braum": 306,
+      "darius": 298,
       "ekko": 11,
       "jinx": 1,
       "thresh": 2,
@@ -4199,9 +4200,9 @@
       "blitzcrank": 1,
       "braum": 14,
       "caitlyn": 115,
-      "darius": 67,
+      "darius": 68,
       "lux": 3,
-      "samira": 10,
+      "samira": 11,
       "senna": 1,
       "teemo": 1,
       "thresh": 19,
@@ -5034,9 +5035,9 @@
       "yasuo": 1
     },
     "quainty": {
-      "akali": 11,
+      "akali": 12,
       "blitzcrank": 170,
-      "braum": 16,
+      "braum": 17,
       "caitlyn": 1,
       "ekko": 1,
       "illaoi": 1,
@@ -5614,12 +5615,12 @@
       "thresh": 1
     },
     "shine": {
-      "ahri": 138,
+      "ahri": 139,
       "blitzcrank": 150,
       "caitlyn": 1,
       "ekko": 1,
       "illaoi": 1,
-      "lux": 15,
+      "lux": 16,
       "sett": 4
     },
     "shining2lk": {
@@ -5838,9 +5839,9 @@
       "ahri": 126,
       "akali": 16,
       "blitzcrank": 2,
-      "caitlyn": 19,
+      "caitlyn": 20,
       "darius": 1,
-      "ekko": 155,
+      "ekko": 156,
       "illaoi": 1,
       "lux": 3,
       "samira": 1,
@@ -6736,8 +6737,8 @@
       "lux": 1
     },
     "windzero7": {
-      "blitzcrank": 181,
-      "darius": 172,
+      "blitzcrank": 182,
+      "darius": 173,
       "illaoi": 1,
       "lux": 8,
       "thresh": 16
@@ -6983,8 +6984,8 @@
       "jinx": 4
     },
     "yougan": {
-      "ekko": 19,
-      "vi": 19
+      "ekko": 20,
+      "vi": 20
     },
     "yousagi": {
       "vi": 1,
@@ -7579,7 +7580,7 @@
       "akali|samira": 1,
       "blitzcrank|yasuo": 1,
       "caitlyn|ekko": 8,
-      "ekko|illaoi": 318,
+      "ekko|illaoi": 320,
       "ekko|jinx": 1,
       "ekko|teemo": 2,
       "ekko|thresh": 12,
@@ -8967,7 +8968,7 @@
       "braum|darius": 1
     },
     "hikari": {
-      "ahri|akali": 100,
+      "ahri|akali": 101,
       "ahri|illaoi": 15,
       "ahri|jinx": 1,
       "ahri|teemo": 1,
@@ -9018,7 +9019,8 @@
       "vi|yasuo": 1
     },
     "hoodimin": {
-      "blitzcrank|darius": 1
+      "blitzcrank|darius": 1,
+      "darius|thresh": 1
     },
     "hookganggod": {
       "blitzcrank|jinx": 1,
@@ -9233,7 +9235,7 @@
       "jinx|teemo": 35,
       "jinx|thresh": 3,
       "samira|teemo": 5,
-      "senna|teemo": 14,
+      "senna|teemo": 15,
       "senna|thresh": 8,
       "teemo|thresh": 1
     },
@@ -9314,7 +9316,7 @@
       "illaoi|jinx": 5,
       "illaoi|yasuo": 2,
       "jinx|lux": 1,
-      "jinx|samira": 20,
+      "jinx|samira": 21,
       "jinx|senna": 8,
       "jinx|teemo": 1,
       "jinx|thresh": 6,
@@ -9564,7 +9566,7 @@
     "kamuisenketsu": {
       "ahri|caitlyn": 2,
       "ahri|ekko": 24,
-      "ahri|lux": 15,
+      "ahri|lux": 16,
       "ekko|lux": 4
     },
     "kaneblueriver": {
@@ -9979,7 +9981,7 @@
     "lightwhisp": {
       "ahri|darius": 1,
       "akali|darius": 1,
-      "braum|darius": 292,
+      "braum|darius": 293,
       "braum|ekko": 9,
       "braum|thresh": 2,
       "braum|vi": 2,
@@ -10430,7 +10432,7 @@
       "caitlyn|darius": 44,
       "caitlyn|thresh": 19,
       "darius|lux": 3,
-      "darius|samira": 10,
+      "darius|samira": 11,
       "darius|senna": 1,
       "darius|teemo": 1,
       "darius|warwick": 2
@@ -11092,7 +11094,7 @@
       "vi|yasuo": 1
     },
     "quainty": {
-      "akali|braum": 9,
+      "akali|braum": 10,
       "akali|yasuo": 2,
       "blitzcrank|braum": 5,
       "blitzcrank|caitlyn": 1,
@@ -11551,6 +11553,7 @@
     },
     "shine": {
       "ahri|blitzcrank": 138,
+      "ahri|lux": 1,
       "blitzcrank|caitlyn": 1,
       "blitzcrank|lux": 11,
       "ekko|illaoi": 1,
@@ -11753,7 +11756,7 @@
       "akali|ekko": 5,
       "akali|illaoi": 1,
       "blitzcrank|thresh": 1,
-      "caitlyn|ekko": 16,
+      "caitlyn|ekko": 17,
       "caitlyn|teemo": 1,
       "caitlyn|yasuo": 2,
       "ekko|lux": 2,
@@ -12523,7 +12526,7 @@
       "darius|lux": 1
     },
     "windzero7": {
-      "blitzcrank|darius": 165,
+      "blitzcrank|darius": 166,
       "blitzcrank|thresh": 16,
       "darius|lux": 7,
       "illaoi|lux": 1
@@ -12726,7 +12729,7 @@
       "ekko|jinx": 4
     },
     "yougan": {
-      "ekko|vi": 19
+      "ekko|vi": 20
     },
     "yousagi": {
       "vi|yasuo": 1
@@ -12906,7 +12909,7 @@
       "darius|illaoi": 6,
       "darius|vi": 1,
       "darius|yasuo": 5,
-      "ekko|illaoi": 67,
+      "ekko|illaoi": 68,
       "ekko|jinx": 8,
       "ekko|senna": 2,
       "ekko|teemo": 15,
@@ -13377,13 +13380,14 @@
       "blitzcrank|teemo": 1,
       "blitzcrank|thresh": 1,
       "braum|vi": 2,
-      "caitlyn|ekko": 1,
+      "caitlyn|ekko": 2,
       "caitlyn|lux": 1,
       "darius|illaoi": 1,
       "darius|jinx": 1,
       "ekko|lux": 1,
       "ekko|senna": 1,
       "ekko|teemo": 1,
+      "ekko|vi": 1,
       "illaoi|yasuo": 1,
       "jinx|lux": 1,
       "jinx|samira": 1,
@@ -13732,7 +13736,7 @@
       "akali|illaoi": 2,
       "akali|vi": 2,
       "akali|yasuo": 2,
-      "blitzcrank|darius": 1,
+      "blitzcrank|darius": 2,
       "braum|lux": 1,
       "caitlyn|darius": 1,
       "darius|lux": 1,
@@ -14225,7 +14229,7 @@
       "ahri|thresh": 3,
       "ahri|vi": 2,
       "ahri|yasuo": 5,
-      "akali|braum": 1,
+      "akali|braum": 2,
       "akali|caitlyn": 2,
       "akali|ekko": 3,
       "akali|jinx": 1,
@@ -14765,6 +14769,7 @@
       "darius|ekko": 2,
       "darius|illaoi": 14,
       "darius|jinx": 5,
+      "darius|thresh": 1,
       "darius|vi": 4,
       "darius|warwick": 1,
       "darius|yasuo": 9,
@@ -15146,7 +15151,7 @@
     "caitlyn|ekko": {
       "ahri|braum": 2,
       "ahri|jinx": 2,
-      "ahri|lux": 1,
+      "ahri|lux": 2,
       "ahri|vi": 1,
       "akali|ekko": 1,
       "akali|senna": 2,
@@ -15617,7 +15622,7 @@
       "braum|vi": 1,
       "darius|lux": 1,
       "illaoi|warwick": 2,
-      "jinx|samira": 1,
+      "jinx|samira": 2,
       "jinx|warwick": 2,
       "lux|vi": 1,
       "senna|sett": 2,
@@ -15660,6 +15665,7 @@
       "ahri|ekko": 1,
       "akali|darius": 1,
       "blitzcrank|illaoi": 1,
+      "braum|darius": 1,
       "braum|thresh": 1,
       "ekko|senna": 1,
       "illaoi|vi": 1,
@@ -15803,7 +15809,7 @@
       "warwick|yasuo": 1
     },
     "ekko|illaoi": {
-      "ahri|akali": 67,
+      "ahri|akali": 68,
       "ahri|blitzcrank": 7,
       "ahri|caitlyn": 7,
       "ahri|darius": 2,
@@ -15873,7 +15879,7 @@
       "jinx|warwick": 12,
       "jinx|yasuo": 12,
       "lux|yasuo": 2,
-      "senna|teemo": 3,
+      "senna|teemo": 4,
       "senna|thresh": 2,
       "senna|warwick": 1,
       "senna|yasuo": 7,
@@ -16154,6 +16160,7 @@
       "ahri|ekko": 12,
       "ahri|illaoi": 15,
       "ahri|jinx": 5,
+      "ahri|lux": 1,
       "ahri|teemo": 10,
       "ahri|thresh": 1,
       "ahri|vi": 8,
@@ -16692,7 +16699,7 @@
       "braum|vi": 1,
       "caitlyn|illaoi": 1,
       "caitlyn|sett": 3,
-      "darius|samira": 1,
+      "darius|samira": 2,
       "ekko|illaoi": 3,
       "illaoi|samira": 2,
       "illaoi|teemo": 1,
@@ -17089,7 +17096,7 @@
       "darius|ekko": 1,
       "darius|samira": 3,
       "darius|thresh": 1,
-      "ekko|illaoi": 3
+      "ekko|illaoi": 4
     },
     "senna|thresh": {
       "ahri|akali": 1,
