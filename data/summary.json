@@ -1,9 +1,9 @@
 {
   "game": "2xko",
   "name": "2XKO",
-  "replays": 7215,
-  "players": 1420,
+  "replays": 7222,
+  "players": 1421,
   "characters": 18,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "engine": "v0.19.0"
 }
