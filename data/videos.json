@@ -7,7 +7,7 @@
     "publishedAt": "2026-12-10T20:00:09Z",
     "thumbnail": "https://i.ytimg.com/vi/b_tP6wCJhWw/maxresdefault.jpg",
     "durationSec": 771,
-    "viewCount": 82,
+    "viewCount": 212,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -25,7 +25,7 @@
           "lux",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -39,7 +39,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -63,7 +63,7 @@
     "publishedAt": "2026-12-10T15:00:12Z",
     "thumbnail": "https://i.ytimg.com/vi/qm899GxjHW0/maxresdefault.jpg",
     "durationSec": 739,
-    "viewCount": 262,
+    "viewCount": 353,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -85,7 +85,7 @@
           "jinx",
           "yasuo"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -99,7 +99,7 @@
           "samira",
           "akali"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -125,7 +125,7 @@
     "publishedAt": "2026-12-10T11:01:10Z",
     "thumbnail": "https://i.ytimg.com/vi/PXveYFoT3Ww/maxresdefault.jpg",
     "durationSec": 643,
-    "viewCount": 869,
+    "viewCount": 1086,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -142,7 +142,7 @@
         "characters": [
           "warwick"
         ],
-        "fuse": null
+        "fuse": "juggernaut"
       },
       {
         "side": "right",
@@ -156,7 +156,7 @@
           "vi",
           "senna"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -180,7 +180,7 @@
     "publishedAt": "2026-12-09T20:00:30Z",
     "thumbnail": "https://i.ytimg.com/vi/7OuruZm6UQI/maxresdefault.jpg",
     "durationSec": 603,
-    "viewCount": 875,
+    "viewCount": 940,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -198,7 +198,7 @@
           "yasuo",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       },
       {
         "side": "right",
@@ -212,7 +212,7 @@
           "vi",
           "senna"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -227,7 +227,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "gk3fiFgXX_o",
@@ -237,7 +238,7 @@
     "publishedAt": "2026-12-09T15:00:13Z",
     "thumbnail": "https://i.ytimg.com/vi/gk3fiFgXX_o/maxresdefault.jpg",
     "durationSec": 784,
-    "viewCount": 589,
+    "viewCount": 679,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -255,7 +256,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -269,7 +270,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -294,7 +295,7 @@
     "publishedAt": "2026-12-09T11:25:31Z",
     "thumbnail": "https://i.ytimg.com/vi/q3pl5UBKFbM/maxresdefault.jpg",
     "durationSec": 698,
-    "viewCount": 2143,
+    "viewCount": 2264,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -312,7 +313,7 @@
           "senna",
           "jinx"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -326,7 +327,7 @@
           "ahri",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -341,7 +342,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "C9pbcPiT0Ag",
@@ -351,7 +353,7 @@
     "publishedAt": "2026-12-08T20:00:24Z",
     "thumbnail": "https://i.ytimg.com/vi/C9pbcPiT0Ag/maxresdefault.jpg",
     "durationSec": 769,
-    "viewCount": 1167,
+    "viewCount": 1172,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -369,7 +371,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -383,7 +385,7 @@
           "samira",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -408,7 +410,7 @@
     "publishedAt": "2026-12-08T15:00:09Z",
     "thumbnail": "https://i.ytimg.com/vi/mhL9h5qsERg/maxresdefault.jpg",
     "durationSec": 822,
-    "viewCount": 817,
+    "viewCount": 823,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -465,7 +467,7 @@
     "publishedAt": "2026-12-08T11:44:18Z",
     "thumbnail": "https://i.ytimg.com/vi/0NLQ4u5IEiw/maxresdefault.jpg",
     "durationSec": 845,
-    "viewCount": 707,
+    "viewCount": 722,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -483,7 +485,7 @@
           "akali",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -497,7 +499,7 @@
           "ahri",
           "darius"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -522,7 +524,7 @@
     "publishedAt": "2026-12-07T20:00:27Z",
     "thumbnail": "https://i.ytimg.com/vi/HRJIbYtDmQE/maxresdefault.jpg",
     "durationSec": 687,
-    "viewCount": 1251,
+    "viewCount": 1273,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -540,7 +542,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -554,7 +556,7 @@
           "akali",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -569,7 +571,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "GIVinyGM44I",
@@ -579,7 +582,7 @@
     "publishedAt": "2026-12-07T15:00:10Z",
     "thumbnail": "https://i.ytimg.com/vi/GIVinyGM44I/maxresdefault.jpg",
     "durationSec": 714,
-    "viewCount": 1100,
+    "viewCount": 1107,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -597,7 +600,7 @@
           "jinx",
           "warwick"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -611,7 +614,7 @@
           "darius",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -626,7 +629,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "BEXvNMd9--A",
@@ -636,7 +640,7 @@
     "publishedAt": "2026-12-07T10:01:57Z",
     "thumbnail": "https://i.ytimg.com/vi/BEXvNMd9--A/maxresdefault.jpg",
     "durationSec": 786,
-    "viewCount": 853,
+    "viewCount": 855,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -654,7 +658,7 @@
           "jinx",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -668,7 +672,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -693,7 +697,7 @@
     "publishedAt": "2026-12-06T20:00:07Z",
     "thumbnail": "https://i.ytimg.com/vi/egEoU5aZkh4/maxresdefault.jpg",
     "durationSec": 630,
-    "viewCount": 2056,
+    "viewCount": 2060,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -711,7 +715,7 @@
           "samira",
           "jinx"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -725,7 +729,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -740,7 +744,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "RXrdh3zeYSw",
@@ -750,7 +755,7 @@
     "publishedAt": "2026-12-06T15:00:28Z",
     "thumbnail": "https://i.ytimg.com/vi/RXrdh3zeYSw/maxresdefault.jpg",
     "durationSec": 693,
-    "viewCount": 1253,
+    "viewCount": 1256,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -768,7 +773,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -782,7 +787,7 @@
           "darius",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -807,7 +812,7 @@
     "publishedAt": "2026-12-06T10:21:18Z",
     "thumbnail": "https://i.ytimg.com/vi/slDo74F2BR4/maxresdefault.jpg",
     "durationSec": 645,
-    "viewCount": 1731,
+    "viewCount": 1735,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -825,7 +830,7 @@
           "darius",
           "braum"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       },
       {
         "side": "right",
@@ -839,7 +844,7 @@
           "darius",
           "thresh"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -863,7 +868,7 @@
     "publishedAt": "2026-12-05T20:00:23Z",
     "thumbnail": "https://i.ytimg.com/vi/930aeAkf-OY/maxresdefault.jpg",
     "durationSec": 653,
-    "viewCount": 2732,
+    "viewCount": 2741,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -881,7 +886,7 @@
           "ekko",
           "vi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -895,7 +900,7 @@
           "lux",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -938,7 +943,7 @@
           "vi",
           "braum"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -952,7 +957,7 @@
           "ekko",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -977,7 +982,7 @@
     "publishedAt": "2026-12-05T11:03:14Z",
     "thumbnail": "https://i.ytimg.com/vi/f_NCwb5StvE/maxresdefault.jpg",
     "durationSec": 591,
-    "viewCount": 2297,
+    "viewCount": 2300,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -995,7 +1000,7 @@
           "akali",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -1009,7 +1014,7 @@
           "vi",
           "braum"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -1024,7 +1029,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "s86hsYqwWGg",
@@ -1034,7 +1040,7 @@
     "publishedAt": "2026-12-04T22:00:02Z",
     "thumbnail": "https://i.ytimg.com/vi/s86hsYqwWGg/maxresdefault.jpg",
     "durationSec": 624,
-    "viewCount": 2362,
+    "viewCount": 2392,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -1052,7 +1058,7 @@
           "samira",
           "darius"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -1066,7 +1072,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -1081,7 +1087,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "qJVxgngBJ2Y",
@@ -1091,7 +1098,7 @@
     "publishedAt": "2026-12-04T15:00:09Z",
     "thumbnail": "https://i.ytimg.com/vi/qJVxgngBJ2Y/maxresdefault.jpg",
     "durationSec": 746,
-    "viewCount": 919,
+    "viewCount": 924,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -1109,7 +1116,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -1123,7 +1130,7 @@
           "akali",
           "vi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -1165,7 +1172,7 @@
           "darius",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -1179,7 +1186,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -1194,7 +1201,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "vU5z6MGmFkA",
@@ -1204,7 +1212,7 @@
     "publishedAt": "2026-12-03T20:00:21Z",
     "thumbnail": "https://i.ytimg.com/vi/vU5z6MGmFkA/maxresdefault.jpg",
     "durationSec": 508,
-    "viewCount": 2555,
+    "viewCount": 2563,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -1222,7 +1230,7 @@
           "lux",
           "darius"
         ],
-        "fuse": null
+        "fuse": "juggernaut"
       },
       {
         "side": "right",
@@ -1235,7 +1243,7 @@
         "characters": [
           "vi"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -1249,7 +1257,8 @@
     ],
     "tags": [],
     "parseConfidence": "low",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "pXwAnoqga_w",
@@ -1259,7 +1268,7 @@
     "publishedAt": "2026-12-03T15:00:00Z",
     "thumbnail": "https://i.ytimg.com/vi/pXwAnoqga_w/maxresdefault.jpg",
     "durationSec": 810,
-    "viewCount": 1588,
+    "viewCount": 1590,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -1277,7 +1286,7 @@
           "jinx",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -1291,7 +1300,7 @@
           "lux",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -1316,7 +1325,7 @@
     "publishedAt": "2026-12-03T11:27:18Z",
     "thumbnail": "https://i.ytimg.com/vi/EVnn463I43U/maxresdefault.jpg",
     "durationSec": 742,
-    "viewCount": 1378,
+    "viewCount": 1385,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -1372,7 +1381,7 @@
     "publishedAt": "2026-12-02T20:00:26Z",
     "thumbnail": "https://i.ytimg.com/vi/T12BbOdZatw/maxresdefault.jpg",
     "durationSec": 564,
-    "viewCount": 2384,
+    "viewCount": 2389,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -1390,7 +1399,7 @@
           "vi",
           "senna"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       },
       {
         "side": "right",
@@ -1404,7 +1413,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -1419,7 +1428,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "H20hz4sbJfU",
@@ -1429,7 +1439,7 @@
     "publishedAt": "2026-12-02T15:30:18Z",
     "thumbnail": "https://i.ytimg.com/vi/H20hz4sbJfU/maxresdefault.jpg",
     "durationSec": 591,
-    "viewCount": 3688,
+    "viewCount": 3690,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -1447,7 +1457,7 @@
           "darius",
           "braum"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -1461,7 +1471,7 @@
           "sett",
           "braum"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -1475,7 +1485,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "0X93CkB5rMo",
@@ -1485,7 +1496,7 @@
     "publishedAt": "2026-12-02T11:11:33Z",
     "thumbnail": "https://i.ytimg.com/vi/0X93CkB5rMo/maxresdefault.jpg",
     "durationSec": 767,
-    "viewCount": 1846,
+    "viewCount": 1850,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -1542,7 +1553,7 @@
     "publishedAt": "2026-12-01T20:00:17Z",
     "thumbnail": "https://i.ytimg.com/vi/8Jugr48kGlA/maxresdefault.jpg",
     "durationSec": 701,
-    "viewCount": 1991,
+    "viewCount": 1992,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -1560,7 +1571,7 @@
           "samira",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -1574,7 +1585,7 @@
           "lux",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -1589,7 +1600,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "uiiYpSF286M",
@@ -1599,7 +1611,7 @@
     "publishedAt": "2026-12-01T16:00:37Z",
     "thumbnail": "https://i.ytimg.com/vi/uiiYpSF286M/maxresdefault.jpg",
     "durationSec": 807,
-    "viewCount": 2179,
+    "viewCount": 2178,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -1617,7 +1629,7 @@
           "samira",
           "darius"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -1631,7 +1643,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -1646,7 +1658,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "JNHqarkt7q8",
@@ -1674,7 +1687,7 @@
           "illaoi",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -1688,7 +1701,7 @@
           "yasuo",
           "teemo"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -1731,7 +1744,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -1745,7 +1758,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -1769,7 +1782,7 @@
     "publishedAt": "2026-11-30T12:35:15Z",
     "thumbnail": "https://i.ytimg.com/vi/igNF2OlGKXo/maxresdefault.jpg",
     "durationSec": 535,
-    "viewCount": 1832,
+    "viewCount": 1838,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -1787,7 +1800,7 @@
           "darius",
           "lux"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -1801,7 +1814,7 @@
           "senna",
           "vi"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -1816,7 +1829,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "eNi_CMVjdxw",
@@ -1844,7 +1858,7 @@
           "warwick",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -1858,7 +1872,7 @@
           "samira",
           "darius"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -1901,7 +1915,7 @@
           "teemo",
           "yasuo"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -1915,7 +1929,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -1940,7 +1954,7 @@
     "publishedAt": "2026-11-27T20:00:26Z",
     "thumbnail": "https://i.ytimg.com/vi/Tc4PeIvw_U4/maxresdefault.jpg",
     "durationSec": 788,
-    "viewCount": 1164,
+    "viewCount": 1165,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -1962,7 +1976,7 @@
           "akali",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -1976,7 +1990,7 @@
           "jinx",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -2001,7 +2015,7 @@
     "publishedAt": "2026-11-27T15:00:20Z",
     "thumbnail": "https://i.ytimg.com/vi/zMTOrNPsJUw/maxresdefault.jpg",
     "durationSec": 707,
-    "viewCount": 6018,
+    "viewCount": 6032,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -2019,7 +2033,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -2033,7 +2047,7 @@
           "sett",
           "senna"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -2048,7 +2062,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "Mdu9SfwlULk",
@@ -2058,7 +2073,7 @@
     "publishedAt": "2026-11-27T10:00:16Z",
     "thumbnail": "https://i.ytimg.com/vi/Mdu9SfwlULk/maxresdefault.jpg",
     "durationSec": 608,
-    "viewCount": 9137,
+    "viewCount": 9142,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -2076,7 +2091,7 @@
           "thresh",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -2089,7 +2104,7 @@
         "characters": [
           "warwick"
         ],
-        "fuse": null
+        "fuse": "juggernaut"
       }
     ],
     "allCharacters": [
@@ -2135,7 +2150,7 @@
           "akali",
           "jinx"
         ],
-        "fuse": null
+        "fuse": "teamfight"
       },
       {
         "side": "right",
@@ -2153,7 +2168,7 @@
           "jinx",
           "akali"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -2170,7 +2185,8 @@
       "mirror"
     ],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "8XPM70MGci4",
@@ -2180,7 +2196,7 @@
     "publishedAt": "2026-11-26T15:00:36Z",
     "thumbnail": "https://i.ytimg.com/vi/8XPM70MGci4/maxresdefault.jpg",
     "durationSec": 887,
-    "viewCount": 3374,
+    "viewCount": 3381,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -2198,7 +2214,7 @@
           "caitlyn",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -2212,7 +2228,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -2227,7 +2243,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "FUQWyDlZSho",
@@ -2255,7 +2272,7 @@
           "braum",
           "vi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -2269,7 +2286,7 @@
           "darius",
           "jinx"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -2284,7 +2301,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "yOMEa-6CtQA",
@@ -2294,7 +2312,7 @@
     "publishedAt": "2026-11-25T20:00:32Z",
     "thumbnail": "https://i.ytimg.com/vi/yOMEa-6CtQA/maxresdefault.jpg",
     "durationSec": 986,
-    "viewCount": 1535,
+    "viewCount": 1537,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -2312,7 +2330,7 @@
           "lux",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -2326,7 +2344,7 @@
           "teemo",
           "darius"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -2351,7 +2369,7 @@
     "publishedAt": "2026-11-25T15:30:07Z",
     "thumbnail": "https://i.ytimg.com/vi/yordBHbJKwI/maxresdefault.jpg",
     "durationSec": 990,
-    "viewCount": 9247,
+    "viewCount": 9252,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -2369,7 +2387,7 @@
           "sett",
           "lux"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -2383,7 +2401,7 @@
           "samira",
           "lux"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -2407,7 +2425,7 @@
     "publishedAt": "2026-11-25T12:46:16Z",
     "thumbnail": "https://i.ytimg.com/vi/7AoNOiA5kxA/maxresdefault.jpg",
     "durationSec": 906,
-    "viewCount": 3072,
+    "viewCount": 3074,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -2425,7 +2443,7 @@
           "akali",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -2439,7 +2457,7 @@
           "samira",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -2463,7 +2481,7 @@
     "publishedAt": "2026-11-24T20:00:13Z",
     "thumbnail": "https://i.ytimg.com/vi/XdIqdFYUxWA/maxresdefault.jpg",
     "durationSec": 672,
-    "viewCount": 2908,
+    "viewCount": 2911,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -2538,7 +2556,7 @@
           "lux",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -2552,7 +2570,7 @@
           "samira",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -2595,7 +2613,7 @@
           "lux",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -2609,7 +2627,7 @@
           "jinx",
           "warwick"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -2634,7 +2652,7 @@
     "publishedAt": "2026-11-23T13:21:40Z",
     "thumbnail": "https://i.ytimg.com/vi/TOWFcYJX6JQ/maxresdefault.jpg",
     "durationSec": 823,
-    "viewCount": 5132,
+    "viewCount": 5133,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -2652,7 +2670,7 @@
           "samira",
           "darius"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -2666,7 +2684,7 @@
           "sett",
           "senna"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -2709,7 +2727,7 @@
           "sett",
           "yasuo"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -2723,7 +2741,7 @@
           "teemo",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -2738,7 +2756,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "vlN8AHsZwuw",
@@ -2748,7 +2767,7 @@
     "publishedAt": "2026-11-22T15:00:26Z",
     "thumbnail": "https://i.ytimg.com/vi/vlN8AHsZwuw/maxresdefault.jpg",
     "durationSec": 712,
-    "viewCount": 5896,
+    "viewCount": 5897,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -2863,7 +2882,7 @@
     "publishedAt": "2026-11-21T12:49:51Z",
     "thumbnail": "https://i.ytimg.com/vi/aoM_xS7zJ_g/maxresdefault.jpg",
     "durationSec": 686,
-    "viewCount": 2401,
+    "viewCount": 2402,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -3035,7 +3054,7 @@
     "publishedAt": "2026-11-19T14:00:23Z",
     "thumbnail": "https://i.ytimg.com/vi/2S3FoTylVqo/maxresdefault.jpg",
     "durationSec": 869,
-    "viewCount": 3343,
+    "viewCount": 3347,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -3093,7 +3112,7 @@
     "publishedAt": "2026-11-19T10:00:18Z",
     "thumbnail": "https://i.ytimg.com/vi/n7iKKDBIloM/maxresdefault.jpg",
     "durationSec": 672,
-    "viewCount": 2623,
+    "viewCount": 2625,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -3151,7 +3170,7 @@
     "publishedAt": "2026-11-18T18:49:01Z",
     "thumbnail": "https://i.ytimg.com/vi/6p25gwBgPPM/maxresdefault.jpg",
     "durationSec": 799,
-    "viewCount": 4186,
+    "viewCount": 4190,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -3214,7 +3233,7 @@
     "publishedAt": "2026-11-18T14:30:18Z",
     "thumbnail": "https://i.ytimg.com/vi/2dLQ3aCn7GM/maxresdefault.jpg",
     "durationSec": 609,
-    "viewCount": 2340,
+    "viewCount": 2343,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -3272,7 +3291,7 @@
     "publishedAt": "2026-11-18T11:00:39Z",
     "thumbnail": "https://i.ytimg.com/vi/KJoDpE-6dVQ/maxresdefault.jpg",
     "durationSec": 688,
-    "viewCount": 4739,
+    "viewCount": 4740,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -3388,7 +3407,7 @@
     "publishedAt": "2026-11-17T15:00:23Z",
     "thumbnail": "https://i.ytimg.com/vi/-ILbBJ1mmtM/maxresdefault.jpg",
     "durationSec": 742,
-    "viewCount": 8167,
+    "viewCount": 8169,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -3445,7 +3464,7 @@
     "publishedAt": "2026-11-17T11:40:53Z",
     "thumbnail": "https://i.ytimg.com/vi/V8RXPZSKm8c/maxresdefault.jpg",
     "durationSec": 891,
-    "viewCount": 8935,
+    "viewCount": 8943,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -3503,7 +3522,7 @@
     "publishedAt": "2026-11-16T16:30:28Z",
     "thumbnail": "https://i.ytimg.com/vi/wkilSFDfNHI/maxresdefault.jpg",
     "durationSec": 858,
-    "viewCount": 10916,
+    "viewCount": 10928,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -3571,7 +3590,7 @@
     "publishedAt": "2026-11-16T13:30:22Z",
     "thumbnail": "https://i.ytimg.com/vi/H1-Xq5fqFq8/maxresdefault.jpg",
     "durationSec": 481,
-    "viewCount": 3987,
+    "viewCount": 3989,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -3633,7 +3652,7 @@
     "publishedAt": "2026-11-16T10:33:38Z",
     "thumbnail": "https://i.ytimg.com/vi/X1aCOk0sT5M/maxresdefault.jpg",
     "durationSec": 821,
-    "viewCount": 1503,
+    "viewCount": 1504,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -3690,7 +3709,7 @@
     "publishedAt": "2026-11-15T15:00:17Z",
     "thumbnail": "https://i.ytimg.com/vi/VrKErMYF55Q/maxresdefault.jpg",
     "durationSec": 782,
-    "viewCount": 2485,
+    "viewCount": 2487,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -3805,7 +3824,7 @@
     "publishedAt": "2026-11-14T19:39:22Z",
     "thumbnail": "https://i.ytimg.com/vi/smYTFj3BrtM/maxresdefault.jpg",
     "durationSec": 767,
-    "viewCount": 10597,
+    "viewCount": 10600,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -3862,7 +3881,7 @@
     "publishedAt": "2026-11-14T15:00:12Z",
     "thumbnail": "https://i.ytimg.com/vi/SErWCkbaOS4/maxresdefault.jpg",
     "durationSec": 901,
-    "viewCount": 3610,
+    "viewCount": 3627,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -4034,7 +4053,7 @@
     "publishedAt": "2026-11-13T15:00:17Z",
     "thumbnail": "https://i.ytimg.com/vi/AYW-dLr-b2k/maxresdefault.jpg",
     "durationSec": 756,
-    "viewCount": 2375,
+    "viewCount": 2378,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -4147,7 +4166,7 @@
     "publishedAt": "2026-11-12T21:05:39Z",
     "thumbnail": "https://i.ytimg.com/vi/xdYoZKfhDDg/maxresdefault.jpg",
     "durationSec": 607,
-    "viewCount": 2891,
+    "viewCount": 2893,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -4261,7 +4280,7 @@
     "publishedAt": "2026-11-12T08:41:08Z",
     "thumbnail": "https://i.ytimg.com/vi/qISwV2NcGAk/maxresdefault.jpg",
     "durationSec": 746,
-    "viewCount": 2166,
+    "viewCount": 2167,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -4376,7 +4395,7 @@
     "publishedAt": "2026-11-11T14:30:13Z",
     "thumbnail": "https://i.ytimg.com/vi/pPnNaeJe44M/maxresdefault.jpg",
     "durationSec": 829,
-    "viewCount": 1469,
+    "viewCount": 1471,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -4433,7 +4452,7 @@
     "publishedAt": "2026-11-11T11:48:57Z",
     "thumbnail": "https://i.ytimg.com/vi/c_8ZNsS8KJ0/maxresdefault.jpg",
     "durationSec": 830,
-    "viewCount": 3961,
+    "viewCount": 3963,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -4547,7 +4566,7 @@
     "publishedAt": "2026-11-10T14:00:03Z",
     "thumbnail": "https://i.ytimg.com/vi/kJPgfGG4Z3c/maxresdefault.jpg",
     "durationSec": 645,
-    "viewCount": 1767,
+    "viewCount": 1768,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -4605,7 +4624,7 @@
     "publishedAt": "2026-11-10T10:42:16Z",
     "thumbnail": "https://i.ytimg.com/vi/zrJe4BpygxM/maxresdefault.jpg",
     "durationSec": 736,
-    "viewCount": 7634,
+    "viewCount": 7637,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -4663,7 +4682,7 @@
     "publishedAt": "2026-11-09T18:00:04Z",
     "thumbnail": "https://i.ytimg.com/vi/Dyx-mO6m4L0/maxresdefault.jpg",
     "durationSec": 787,
-    "viewCount": 1531,
+    "viewCount": 1534,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -4949,7 +4968,7 @@
     "publishedAt": "2026-11-08T13:00:14Z",
     "thumbnail": "https://i.ytimg.com/vi/V_8gsvv2j_Q/maxresdefault.jpg",
     "durationSec": 689,
-    "viewCount": 4270,
+    "viewCount": 4273,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -5233,7 +5252,7 @@
     "publishedAt": "2026-11-06T20:00:28Z",
     "thumbnail": "https://i.ytimg.com/vi/AvuFENuDosc/maxresdefault.jpg",
     "durationSec": 829,
-    "viewCount": 7497,
+    "viewCount": 7499,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -5289,7 +5308,7 @@
     "publishedAt": "2026-11-06T17:00:34Z",
     "thumbnail": "https://i.ytimg.com/vi/p-9fc4H8alA/maxresdefault.jpg",
     "durationSec": 828,
-    "viewCount": 6711,
+    "viewCount": 6713,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -5410,7 +5429,7 @@
     "publishedAt": "2026-11-06T10:55:54Z",
     "thumbnail": "https://i.ytimg.com/vi/cbEf0raMXsE/maxresdefault.jpg",
     "durationSec": 756,
-    "viewCount": 1519,
+    "viewCount": 1520,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -5587,7 +5606,7 @@
     "publishedAt": "2026-11-05T14:00:37Z",
     "thumbnail": "https://i.ytimg.com/vi/YpF7f835Qxo/maxresdefault.jpg",
     "durationSec": 587,
-    "viewCount": 2075,
+    "viewCount": 2082,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -5644,7 +5663,7 @@
     "publishedAt": "2026-11-05T11:24:52Z",
     "thumbnail": "https://i.ytimg.com/vi/qwhbj7sfIOs/maxresdefault.jpg",
     "durationSec": 983,
-    "viewCount": 13279,
+    "viewCount": 13314,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -5759,7 +5778,7 @@
     "publishedAt": "2026-11-04T16:30:03Z",
     "thumbnail": "https://i.ytimg.com/vi/QAB51sQtopo/maxresdefault.jpg",
     "durationSec": 831,
-    "viewCount": 3239,
+    "viewCount": 3241,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -6230,7 +6249,7 @@
     "publishedAt": "2026-11-02T20:00:37Z",
     "thumbnail": "https://i.ytimg.com/vi/jzpnl9I2h2I/maxresdefault.jpg",
     "durationSec": 633,
-    "viewCount": 2448,
+    "viewCount": 2452,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -6287,7 +6306,7 @@
     "publishedAt": "2026-11-02T16:30:03Z",
     "thumbnail": "https://i.ytimg.com/vi/BswCYhjZ5H4/maxresdefault.jpg",
     "durationSec": 886,
-    "viewCount": 13450,
+    "viewCount": 13453,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -6582,7 +6601,7 @@
     "publishedAt": "2026-11-01T10:05:57Z",
     "thumbnail": "https://i.ytimg.com/vi/aYN5Ju3BAO4/maxresdefault.jpg",
     "durationSec": 877,
-    "viewCount": 9403,
+    "viewCount": 9407,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -6640,7 +6659,7 @@
     "publishedAt": "2026-10-31T19:00:09Z",
     "thumbnail": "https://i.ytimg.com/vi/ic6m2_Q86aY/maxresdefault.jpg",
     "durationSec": 728,
-    "viewCount": 10894,
+    "viewCount": 10897,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -6810,7 +6829,7 @@
     "publishedAt": "2026-10-31T10:09:13Z",
     "thumbnail": "https://i.ytimg.com/vi/y9Jc2Wz8DwM/maxresdefault.jpg",
     "durationSec": 790,
-    "viewCount": 4192,
+    "viewCount": 4195,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -6867,7 +6886,7 @@
     "publishedAt": "2026-10-30T21:00:21Z",
     "thumbnail": "https://i.ytimg.com/vi/zm97va6W8T4/maxresdefault.jpg",
     "durationSec": 653,
-    "viewCount": 3113,
+    "viewCount": 3114,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -6923,7 +6942,7 @@
     "publishedAt": "2026-10-30T18:00:34Z",
     "thumbnail": "https://i.ytimg.com/vi/igeU2tRE1Tg/maxresdefault.jpg",
     "durationSec": 881,
-    "viewCount": 6380,
+    "viewCount": 6383,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -7036,7 +7055,7 @@
     "publishedAt": "2026-10-30T13:00:05Z",
     "thumbnail": "https://i.ytimg.com/vi/uM2zwRZUGdU/maxresdefault.jpg",
     "durationSec": 991,
-    "viewCount": 8588,
+    "viewCount": 8596,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -7093,7 +7112,7 @@
     "publishedAt": "2026-10-30T09:59:12Z",
     "thumbnail": "https://i.ytimg.com/vi/H3JiKLT5Sao/maxresdefault.jpg",
     "durationSec": 634,
-    "viewCount": 7123,
+    "viewCount": 7126,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -7150,7 +7169,7 @@
     "publishedAt": "2026-10-29T18:00:11Z",
     "thumbnail": "https://i.ytimg.com/vi/Jfshei6oDWE/maxresdefault.jpg",
     "durationSec": 637,
-    "viewCount": 5899,
+    "viewCount": 5901,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -7206,7 +7225,7 @@
     "publishedAt": "2026-10-29T15:00:08Z",
     "thumbnail": "https://i.ytimg.com/vi/rwT6-yDxYKU/maxresdefault.jpg",
     "durationSec": 711,
-    "viewCount": 6286,
+    "viewCount": 6288,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -7319,7 +7338,7 @@
     "publishedAt": "2026-10-29T09:50:40Z",
     "thumbnail": "https://i.ytimg.com/vi/6D33L4q32tI/maxresdefault.jpg",
     "durationSec": 742,
-    "viewCount": 6851,
+    "viewCount": 6861,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -7444,7 +7463,7 @@
     "publishedAt": "2026-10-28T16:00:35Z",
     "thumbnail": "https://i.ytimg.com/vi/n7GsKCsTB28/maxresdefault.jpg",
     "durationSec": 627,
-    "viewCount": 4992,
+    "viewCount": 4993,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -7558,7 +7577,7 @@
     "publishedAt": "2026-10-28T10:45:12Z",
     "thumbnail": "https://i.ytimg.com/vi/fb9xlL-kGk8/maxresdefault.jpg",
     "durationSec": 770,
-    "viewCount": 11296,
+    "viewCount": 11298,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -7614,7 +7633,7 @@
     "publishedAt": "2026-10-28T08:40:07Z",
     "thumbnail": "https://i.ytimg.com/vi/NhIxWPVD_QI/maxresdefault.jpg",
     "durationSec": 623,
-    "viewCount": 29698,
+    "viewCount": 29700,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -7671,7 +7690,7 @@
     "publishedAt": "2026-10-28T05:00:04Z",
     "thumbnail": "https://i.ytimg.com/vi/MGp2DqCZ6e4/maxresdefault.jpg",
     "durationSec": 927,
-    "viewCount": 17847,
+    "viewCount": 17849,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -7728,7 +7747,7 @@
     "publishedAt": "2026-10-28T03:00:06Z",
     "thumbnail": "https://i.ytimg.com/vi/H1iPbdMwCkc/maxresdefault.jpg",
     "durationSec": 472,
-    "viewCount": 10739,
+    "viewCount": 10740,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -7785,7 +7804,7 @@
     "publishedAt": "2026-10-28T00:53:01Z",
     "thumbnail": "https://i.ytimg.com/vi/SP0PLfZm71E/maxresdefault.jpg",
     "durationSec": 645,
-    "viewCount": 50969,
+    "viewCount": 50978,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.3",
@@ -8013,7 +8032,7 @@
     "publishedAt": "2026-10-26T13:51:34Z",
     "thumbnail": "https://i.ytimg.com/vi/rITYgOLIwtA/maxresdefault.jpg",
     "durationSec": 731,
-    "viewCount": 1131,
+    "viewCount": 1132,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.1",
@@ -8355,7 +8374,7 @@
     "publishedAt": "2026-10-23T11:46:16Z",
     "thumbnail": "https://i.ytimg.com/vi/UIv5CSQ-jL0/maxresdefault.jpg",
     "durationSec": 744,
-    "viewCount": 7218,
+    "viewCount": 7221,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.1",
@@ -9388,7 +9407,7 @@
     "publishedAt": "2026-10-05T12:07:31Z",
     "thumbnail": "https://i.ytimg.com/vi/QCi3GQCAQR0/maxresdefault.jpg",
     "durationSec": 915,
-    "viewCount": 1711,
+    "viewCount": 1712,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.1",
@@ -10610,7 +10629,7 @@
     "publishedAt": "2026-09-28T12:12:44Z",
     "thumbnail": "https://i.ytimg.com/vi/TUbWCQeLQDE/maxresdefault.jpg",
     "durationSec": 900,
-    "viewCount": 5900,
+    "viewCount": 5901,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.1",
@@ -11239,7 +11258,7 @@
     "publishedAt": "2026-09-24T10:05:55Z",
     "thumbnail": "https://i.ytimg.com/vi/LW7GYe06aZQ/maxresdefault.jpg",
     "durationSec": 812,
-    "viewCount": 2842,
+    "viewCount": 2843,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.1",
@@ -11994,7 +12013,7 @@
     "publishedAt": "2026-09-19T13:00:04Z",
     "thumbnail": "https://i.ytimg.com/vi/Tknqg7wmtWE/maxresdefault.jpg",
     "durationSec": 812,
-    "viewCount": 5250,
+    "viewCount": 5251,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.1",
@@ -13080,7 +13099,7 @@
     "publishedAt": "2026-09-13T10:14:22Z",
     "thumbnail": "https://i.ytimg.com/vi/7Y0mjeJyq18/maxresdefault.jpg",
     "durationSec": 620,
-    "viewCount": 7267,
+    "viewCount": 7270,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.1",
@@ -13315,7 +13334,7 @@
     "publishedAt": "2026-09-11T21:00:34Z",
     "thumbnail": "https://i.ytimg.com/vi/F3Z7--xqHsk/maxresdefault.jpg",
     "durationSec": 845,
-    "viewCount": 3738,
+    "viewCount": 3739,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.1",
@@ -13620,7 +13639,7 @@
     "publishedAt": "2026-09-09T20:30:22Z",
     "thumbnail": "https://i.ytimg.com/vi/IfMTdoB9Cy0/maxresdefault.jpg",
     "durationSec": 930,
-    "viewCount": 2844,
+    "viewCount": 2846,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.1",
@@ -13791,7 +13810,7 @@
     "publishedAt": "2026-09-09T11:12:16Z",
     "thumbnail": "https://i.ytimg.com/vi/aLuYrvge8Ho/maxresdefault.jpg",
     "durationSec": 857,
-    "viewCount": 8528,
+    "viewCount": 8529,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.1",
@@ -13848,7 +13867,7 @@
     "publishedAt": "2026-09-09T04:00:30Z",
     "thumbnail": "https://i.ytimg.com/vi/NSIcRoytVPk/maxresdefault.jpg",
     "durationSec": 1041,
-    "viewCount": 11653,
+    "viewCount": 11654,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.1",
@@ -13904,7 +13923,7 @@
     "publishedAt": "2026-09-09T01:30:01Z",
     "thumbnail": "https://i.ytimg.com/vi/P-nVSJK-LXs/maxresdefault.jpg",
     "durationSec": 638,
-    "viewCount": 19182,
+    "viewCount": 19185,
     "season": 1,
     "patch": null,
     "patchVersion": "1.3.1",
@@ -16150,7 +16169,7 @@
     "publishedAt": "2026-08-22T19:05:19Z",
     "thumbnail": "https://i.ytimg.com/vi/JC-vGGRc9JM/maxresdefault.jpg",
     "durationSec": 603,
-    "viewCount": 738,
+    "viewCount": 739,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.5",
@@ -17067,7 +17086,7 @@
     "publishedAt": "2026-08-19T14:15:27Z",
     "thumbnail": "https://i.ytimg.com/vi/x-BWg8b4AkU/maxresdefault.jpg",
     "durationSec": 753,
-    "viewCount": 1243,
+    "viewCount": 1244,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.5",
@@ -18851,7 +18870,7 @@
     "publishedAt": "2026-08-13T12:30:30Z",
     "thumbnail": "https://i.ytimg.com/vi/YyHThTLOySg/maxresdefault.jpg",
     "durationSec": 884,
-    "viewCount": 2350,
+    "viewCount": 2351,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.5",
@@ -19193,7 +19212,7 @@
     "publishedAt": "2026-08-12T12:30:12Z",
     "thumbnail": "https://i.ytimg.com/vi/Off6hEaHxEA/maxresdefault.jpg",
     "durationSec": 827,
-    "viewCount": 917,
+    "viewCount": 920,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.5",
@@ -19533,7 +19552,7 @@
     "publishedAt": "2026-08-11T11:30:11Z",
     "thumbnail": "https://i.ytimg.com/vi/zCF7cUrJFHk/maxresdefault.jpg",
     "durationSec": 920,
-    "viewCount": 1520,
+    "viewCount": 1521,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.5",
@@ -20507,7 +20526,7 @@
     "publishedAt": "2026-08-07T23:00:10Z",
     "thumbnail": "https://i.ytimg.com/vi/TRD3YMnxLrg/maxresdefault.jpg",
     "durationSec": 616,
-    "viewCount": 958,
+    "viewCount": 959,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.5",
@@ -23504,7 +23523,7 @@
     "publishedAt": "2026-07-30T12:30:21Z",
     "thumbnail": "https://i.ytimg.com/vi/8sQV-VP2aKQ/maxresdefault.jpg",
     "durationSec": 726,
-    "viewCount": 6184,
+    "viewCount": 6185,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.5",
@@ -24586,7 +24605,7 @@
     "publishedAt": "2026-07-27T11:25:42Z",
     "thumbnail": "https://i.ytimg.com/vi/JLAJ4GWRqik/maxresdefault.jpg",
     "durationSec": 674,
-    "viewCount": 5058,
+    "viewCount": 5059,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.5",
@@ -28035,7 +28054,7 @@
     "publishedAt": "2026-07-16T22:30:15Z",
     "thumbnail": "https://i.ytimg.com/vi/gmJKgO0_Fqo/maxresdefault.jpg",
     "durationSec": 671,
-    "viewCount": 1128,
+    "viewCount": 1129,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -29283,7 +29302,7 @@
     "publishedAt": "2026-07-13T12:30:26Z",
     "thumbnail": "https://i.ytimg.com/vi/5ehHxiFOESc/maxresdefault.jpg",
     "durationSec": 550,
-    "viewCount": 6684,
+    "viewCount": 6687,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -29572,7 +29591,7 @@
     "publishedAt": "2026-07-12T15:00:23Z",
     "thumbnail": "https://i.ytimg.com/vi/patd3m7TzYM/maxresdefault.jpg",
     "durationSec": 724,
-    "viewCount": 1411,
+    "viewCount": 1412,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -30370,7 +30389,7 @@
     "publishedAt": "2026-07-10T12:00:11Z",
     "thumbnail": "https://i.ytimg.com/vi/57E8T7a7_y4/maxresdefault.jpg",
     "durationSec": 817,
-    "viewCount": 2427,
+    "viewCount": 2429,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -30882,7 +30901,7 @@
     "publishedAt": "2026-07-08T17:00:02Z",
     "thumbnail": "https://i.ytimg.com/vi/p5G4i00ZHnc/maxresdefault.jpg",
     "durationSec": 838,
-    "viewCount": 1149,
+    "viewCount": 1151,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -32089,7 +32108,7 @@
     "publishedAt": "2026-07-05T10:15:28Z",
     "thumbnail": "https://i.ytimg.com/vi/9y-3jRWgWNg/maxresdefault.jpg",
     "durationSec": 690,
-    "viewCount": 2178,
+    "viewCount": 2182,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -32375,7 +32394,7 @@
     "publishedAt": "2026-07-04T15:30:02Z",
     "thumbnail": "https://i.ytimg.com/vi/o5-B_KIcaso/maxresdefault.jpg",
     "durationSec": 711,
-    "viewCount": 1673,
+    "viewCount": 1678,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -33865,7 +33884,7 @@
     "publishedAt": "2026-06-29T15:00:21Z",
     "thumbnail": "https://i.ytimg.com/vi/fIGAwr625eY/maxresdefault.jpg",
     "durationSec": 481,
-    "viewCount": 3175,
+    "viewCount": 3176,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -36606,7 +36625,7 @@
     "publishedAt": "2026-06-21T15:30:11Z",
     "thumbnail": "https://i.ytimg.com/vi/LHqKFzBqUOY/maxresdefault.jpg",
     "durationSec": 631,
-    "viewCount": 2053,
+    "viewCount": 2054,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -38066,7 +38085,7 @@
     "publishedAt": "2026-06-17T17:00:07Z",
     "thumbnail": "https://i.ytimg.com/vi/uwswl0BIiks/maxresdefault.jpg",
     "durationSec": 564,
-    "viewCount": 2933,
+    "viewCount": 2936,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -39392,7 +39411,7 @@
     "publishedAt": "2026-06-14T10:35:55Z",
     "thumbnail": "https://i.ytimg.com/vi/Z_yiI1z3cBs/maxresdefault.jpg",
     "durationSec": 817,
-    "viewCount": 1719,
+    "viewCount": 1720,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -39921,7 +39940,7 @@
     "publishedAt": "2026-06-12T23:00:25Z",
     "thumbnail": "https://i.ytimg.com/vi/hRqOoQzaHr0/maxresdefault.jpg",
     "durationSec": 532,
-    "viewCount": 3226,
+    "viewCount": 3230,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -40613,7 +40632,7 @@
     "publishedAt": "2026-06-11T10:00:34Z",
     "thumbnail": "https://i.ytimg.com/vi/6bVn69OnAyc/maxresdefault.jpg",
     "durationSec": 1037,
-    "viewCount": 13271,
+    "viewCount": 13272,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -41702,7 +41721,7 @@
     "publishedAt": "2026-06-08T15:30:20Z",
     "thumbnail": "https://i.ytimg.com/vi/AfB0lxsSA9Y/maxresdefault.jpg",
     "durationSec": 925,
-    "viewCount": 767,
+    "viewCount": 768,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.1",
@@ -45463,7 +45482,7 @@
     "publishedAt": "2026-05-28T09:30:23Z",
     "thumbnail": "https://i.ytimg.com/vi/71R2erbW204/maxresdefault.jpg",
     "durationSec": 767,
-    "viewCount": 3317,
+    "viewCount": 3319,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.1",
@@ -45581,7 +45600,7 @@
     "publishedAt": "2026-05-27T20:00:06Z",
     "thumbnail": "https://i.ytimg.com/vi/12ez_1I7u3g/maxresdefault.jpg",
     "durationSec": 682,
-    "viewCount": 1330,
+    "viewCount": 1331,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.1",
@@ -49630,7 +49649,7 @@
     "publishedAt": "2026-05-16T09:40:51Z",
     "thumbnail": "https://i.ytimg.com/vi/aPZJQWi-E7E/maxresdefault.jpg",
     "durationSec": 894,
-    "viewCount": 1622,
+    "viewCount": 1623,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.1",
@@ -57450,7 +57469,7 @@
     "publishedAt": "2026-04-24T15:00:00Z",
     "thumbnail": "https://i.ytimg.com/vi/_AVwU-9xqvY/maxresdefault.jpg",
     "durationSec": 809,
-    "viewCount": 1177,
+    "viewCount": 1178,
     "season": 1,
     "patch": null,
     "patchVersion": "1.1.5",
@@ -59356,7 +59375,7 @@
     "publishedAt": "2026-04-19T00:00:00Z",
     "thumbnail": "https://i.ytimg.com/vi/Seq2rUHRkhU/maxresdefault.jpg",
     "durationSec": 900,
-    "viewCount": 1022,
+    "viewCount": 1026,
     "season": 1,
     "patch": null,
     "patchVersion": "1.1.5",
@@ -61652,7 +61671,7 @@
     "publishedAt": "2026-04-12T15:30:00Z",
     "thumbnail": "https://i.ytimg.com/vi/EyL1PclHXuA/maxresdefault.jpg",
     "durationSec": 560,
-    "viewCount": 2069,
+    "viewCount": 2070,
     "season": 1,
     "patch": null,
     "patchVersion": "1.1.5",
@@ -63493,7 +63512,7 @@
     "publishedAt": "2026-04-07T13:30:00Z",
     "thumbnail": "https://i.ytimg.com/vi/fpOrRvoIt_o/maxresdefault.jpg",
     "durationSec": 797,
-    "viewCount": 676,
+    "viewCount": 677,
     "season": 1,
     "patch": null,
     "patchVersion": "1.1.5",
@@ -64242,7 +64261,7 @@
     "publishedAt": "2026-04-05T10:31:56Z",
     "thumbnail": "https://i.ytimg.com/vi/AUZEO3Q8sAw/maxresdefault.jpg",
     "durationSec": 720,
-    "viewCount": 466,
+    "viewCount": 467,
     "season": 1,
     "patch": null,
     "patchVersion": "1.1.3",
@@ -70577,7 +70596,7 @@
     "publishedAt": "2026-03-17T01:00:00Z",
     "thumbnail": "https://i.ytimg.com/vi/dIAopmtQ5uM/maxresdefault.jpg",
     "durationSec": 883,
-    "viewCount": 712,
+    "viewCount": 713,
     "season": 1,
     "patch": null,
     "patchVersion": "1.1.3",
@@ -70692,7 +70711,7 @@
     "publishedAt": "2026-03-16T19:00:00Z",
     "thumbnail": "https://i.ytimg.com/vi/dPSjfMGJtEI/maxresdefault.jpg",
     "durationSec": 773,
-    "viewCount": 462,
+    "viewCount": 463,
     "season": 1,
     "patch": null,
     "patchVersion": "1.1.3",
@@ -78399,7 +78418,7 @@
     "publishedAt": "2026-02-20T11:40:56Z",
     "thumbnail": "https://i.ytimg.com/vi/re2zo2rY77U/maxresdefault.jpg",
     "durationSec": 841,
-    "viewCount": 8138,
+    "viewCount": 8139,
     "season": 1,
     "patch": null,
     "patchVersion": "1.1.2",
@@ -78581,7 +78600,7 @@
     "publishedAt": "2026-02-19T17:00:00Z",
     "thumbnail": "https://i.ytimg.com/vi/PUbHpWAKTwA/maxresdefault.jpg",
     "durationSec": 819,
-    "viewCount": 1071,
+    "viewCount": 1072,
     "season": 1,
     "patch": null,
     "patchVersion": "1.1.2",
@@ -78928,7 +78947,7 @@
     "publishedAt": "2026-02-18T13:08:14Z",
     "thumbnail": "https://i.ytimg.com/vi/8MViJuXipek/maxresdefault.jpg",
     "durationSec": 816,
-    "viewCount": 4001,
+    "viewCount": 4003,
     "season": 1,
     "patch": null,
     "patchVersion": "1.1.2",
@@ -82669,7 +82688,7 @@
     "publishedAt": "2026-02-04T15:30:00Z",
     "thumbnail": "https://i.ytimg.com/vi/u5md_NFn8FI/maxresdefault.jpg",
     "durationSec": 766,
-    "viewCount": 2282,
+    "viewCount": 2283,
     "season": 1,
     "patch": null,
     "patchVersion": "1.1.1",
@@ -83025,7 +83044,7 @@
     "publishedAt": "2026-02-03T16:15:00Z",
     "thumbnail": "https://i.ytimg.com/vi/-lggIcYTwE4/maxresdefault.jpg",
     "durationSec": 838,
-    "viewCount": 3930,
+    "viewCount": 3931,
     "season": 1,
     "patch": null,
     "patchVersion": "1.1.1",
@@ -84454,7 +84473,7 @@
     "publishedAt": "2026-01-30T08:54:17Z",
     "thumbnail": "https://i.ytimg.com/vi/OpuCsDPk4Ws/maxresdefault.jpg",
     "durationSec": 685,
-    "viewCount": 4383,
+    "viewCount": 4384,
     "season": 1,
     "patch": null,
     "patchVersion": "1.1.1",
@@ -92980,7 +92999,7 @@
     "publishedAt": "2025-12-13T09:37:05Z",
     "thumbnail": "https://i.ytimg.com/vi/cKuqQhQcDF4/maxresdefault.jpg",
     "durationSec": 813,
-    "viewCount": 2058,
+    "viewCount": 2059,
     "season": 0,
     "patch": null,
     "patchVersion": "1.0.3",
@@ -113920,7 +113939,7 @@
     "publishedAt": "2025-10-13T13:30:29Z",
     "thumbnail": "https://i.ytimg.com/vi/YcEF0hJJPvg/maxresdefault.jpg",
     "durationSec": 677,
-    "viewCount": 10785,
+    "viewCount": 10787,
     "season": 0,
     "patch": null,
     "patchVersion": "1.0.1",
@@ -114952,7 +114971,7 @@
     "publishedAt": "2025-10-10T20:59:13Z",
     "thumbnail": "https://i.ytimg.com/vi/t2MgIPjjoZc/maxresdefault.jpg",
     "durationSec": 670,
-    "viewCount": 8080,
+    "viewCount": 8081,
     "season": 0,
     "patch": null,
     "patchVersion": "1.0.1",
@@ -115642,7 +115661,7 @@
     "publishedAt": "2025-10-06T05:30:31Z",
     "thumbnail": "https://i.ytimg.com/vi/fcEbwBd-aPE/maxresdefault.jpg",
     "durationSec": 671,
-    "viewCount": 1130,
+    "viewCount": 1131,
     "season": null,
     "patch": null,
     "patchVersion": null,
@@ -119058,7 +119077,7 @@
     "publishedAt": "2025-09-25T08:53:45Z",
     "thumbnail": "https://i.ytimg.com/vi/1ekkgl3caW8/maxresdefault.jpg",
     "durationSec": 931,
-    "viewCount": 130324,
+    "viewCount": 130326,
     "season": null,
     "patch": null,
     "patchVersion": null,
@@ -119573,7 +119592,7 @@
     "publishedAt": "2025-09-23T09:49:51Z",
     "thumbnail": "https://i.ytimg.com/vi/ILEf8XkaaDg/maxresdefault.jpg",
     "durationSec": 783,
-    "viewCount": 9724,
+    "viewCount": 9725,
     "season": null,
     "patch": null,
     "patchVersion": null,
@@ -119802,7 +119821,7 @@
     "publishedAt": "2025-09-22T09:38:18Z",
     "thumbnail": "https://i.ytimg.com/vi/KQoKWMiVRBQ/maxresdefault.jpg",
     "durationSec": 860,
-    "viewCount": 53588,
+    "viewCount": 53589,
     "season": null,
     "patch": null,
     "patchVersion": null,
@@ -120315,7 +120334,7 @@
     "publishedAt": "2026-12-10T21:30:18Z",
     "thumbnail": "https://i.ytimg.com/vi/P6vWuru_-Bs/maxresdefault.jpg",
     "durationSec": 1019,
-    "viewCount": 13,
+    "viewCount": 72,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -120333,7 +120352,7 @@
           "yasuo",
           "samira"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -120347,7 +120366,7 @@
           "akali",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -120372,7 +120391,7 @@
     "publishedAt": "2026-12-10T15:30:06Z",
     "thumbnail": "https://i.ytimg.com/vi/tyjnAAjunZI/maxresdefault.jpg",
     "durationSec": 896,
-    "viewCount": 93,
+    "viewCount": 143,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -120390,7 +120409,7 @@
           "ekko",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -120404,7 +120423,7 @@
           "ahri",
           "darius"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -120429,7 +120448,7 @@
     "publishedAt": "2026-12-10T09:00:09Z",
     "thumbnail": "https://i.ytimg.com/vi/miGiBiTx69Q/maxresdefault.jpg",
     "durationSec": 860,
-    "viewCount": 50,
+    "viewCount": 65,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -120447,7 +120466,7 @@
           "akali",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -120461,7 +120480,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -120485,7 +120504,7 @@
     "publishedAt": "2026-12-10T03:00:37Z",
     "thumbnail": "https://i.ytimg.com/vi/eMnOv8hTf6E/maxresdefault.jpg",
     "durationSec": 659,
-    "viewCount": 243,
+    "viewCount": 262,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -120503,7 +120522,7 @@
           "darius",
           "thresh"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       },
       {
         "side": "right",
@@ -120517,7 +120536,7 @@
           "braum",
           "darius"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -120541,7 +120560,7 @@
     "publishedAt": "2026-12-09T21:00:11Z",
     "thumbnail": "https://i.ytimg.com/vi/w34-Mui7RhI/maxresdefault.jpg",
     "durationSec": 646,
-    "viewCount": 108,
+    "viewCount": 150,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -120559,7 +120578,7 @@
           "ekko",
           "yasuo"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -120573,7 +120592,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -120588,7 +120607,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "PaHBreyuoTo",
@@ -120598,7 +120618,7 @@
     "publishedAt": "2026-12-09T15:00:30Z",
     "thumbnail": "https://i.ytimg.com/vi/PaHBreyuoTo/maxresdefault.jpg",
     "durationSec": 742,
-    "viewCount": 494,
+    "viewCount": 621,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -120616,7 +120636,7 @@
           "akali",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -120630,7 +120650,7 @@
           "thresh",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -120644,7 +120664,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "laIyyPL_cCw",
@@ -120654,7 +120675,7 @@
     "publishedAt": "2026-12-09T09:00:25Z",
     "thumbnail": "https://i.ytimg.com/vi/laIyyPL_cCw/maxresdefault.jpg",
     "durationSec": 773,
-    "viewCount": 158,
+    "viewCount": 161,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -120672,7 +120693,7 @@
           "jinx",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -120686,7 +120707,7 @@
           "darius",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -120701,7 +120722,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "eK3KbZZhX1E",
@@ -120711,7 +120733,7 @@
     "publishedAt": "2026-12-09T03:00:26Z",
     "thumbnail": "https://i.ytimg.com/vi/eK3KbZZhX1E/maxresdefault.jpg",
     "durationSec": 734,
-    "viewCount": 375,
+    "viewCount": 378,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -120729,7 +120751,7 @@
           "akali",
           "caitlyn"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -120743,7 +120765,7 @@
           "warwick",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -120825,7 +120847,7 @@
     "publishedAt": "2026-12-08T15:00:28Z",
     "thumbnail": "https://i.ytimg.com/vi/b0Vz3pG55CE/maxresdefault.jpg",
     "durationSec": 755,
-    "viewCount": 143,
+    "viewCount": 148,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -120843,7 +120865,7 @@
           "jinx",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -120857,7 +120879,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -120882,7 +120904,7 @@
     "publishedAt": "2026-12-08T09:00:14Z",
     "thumbnail": "https://i.ytimg.com/vi/3otmG923wGU/maxresdefault.jpg",
     "durationSec": 749,
-    "viewCount": 181,
+    "viewCount": 185,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -120900,7 +120922,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -120914,7 +120936,7 @@
           "akali",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -120929,7 +120951,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "2QA4H9zNYW8",
@@ -120939,7 +120962,7 @@
     "publishedAt": "2026-12-08T03:00:20Z",
     "thumbnail": "https://i.ytimg.com/vi/2QA4H9zNYW8/maxresdefault.jpg",
     "durationSec": 694,
-    "viewCount": 443,
+    "viewCount": 461,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -120957,7 +120980,7 @@
           "warwick",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -120971,7 +120994,7 @@
           "yasuo",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -120986,7 +121009,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "-pHU1moJCAg",
@@ -120996,7 +121020,7 @@
     "publishedAt": "2026-12-07T21:00:15Z",
     "thumbnail": "https://i.ytimg.com/vi/-pHU1moJCAg/maxresdefault.jpg",
     "durationSec": 585,
-    "viewCount": 766,
+    "viewCount": 770,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -121014,7 +121038,7 @@
           "jinx",
           "vi"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -121028,7 +121052,7 @@
           "yasuo",
           "sett"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121043,7 +121067,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "cLXT1YE1pI0",
@@ -121053,7 +121078,7 @@
     "publishedAt": "2026-12-07T15:00:16Z",
     "thumbnail": "https://i.ytimg.com/vi/cLXT1YE1pI0/maxresdefault.jpg",
     "durationSec": 830,
-    "viewCount": 438,
+    "viewCount": 443,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -121071,7 +121096,7 @@
           "jinx",
           "senna"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -121085,7 +121110,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121100,7 +121125,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "CX64RBpXyvw",
@@ -121110,7 +121136,7 @@
     "publishedAt": "2026-12-07T09:00:22Z",
     "thumbnail": "https://i.ytimg.com/vi/CX64RBpXyvw/maxresdefault.jpg",
     "durationSec": 668,
-    "viewCount": 279,
+    "viewCount": 283,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -121128,7 +121154,7 @@
           "vi",
           "senna"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -121142,7 +121168,7 @@
           "ekko",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121167,7 +121193,7 @@
     "publishedAt": "2026-12-07T03:00:00Z",
     "thumbnail": "https://i.ytimg.com/vi/03iq5rvPHCY/maxresdefault.jpg",
     "durationSec": 728,
-    "viewCount": 300,
+    "viewCount": 302,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -121185,7 +121211,7 @@
           "darius",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -121199,7 +121225,7 @@
           "jinx",
           "yasuo"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121214,7 +121240,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "Ap0JAfSHGas",
@@ -121242,7 +121269,7 @@
           "samira",
           "vi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -121256,7 +121283,7 @@
           "akali",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121299,7 +121326,7 @@
           "samira",
           "darius"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -121313,7 +121340,7 @@
           "jinx",
           "samira"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -121355,7 +121382,7 @@
           "lux",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -121369,7 +121396,7 @@
           "ekko",
           "caitlyn"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121412,7 +121439,7 @@
           "akali",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -121426,7 +121453,7 @@
           "ekko",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121469,7 +121496,7 @@
           "teemo",
           "senna"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -121483,7 +121510,7 @@
           "ekko",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121498,7 +121525,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "QoHpRqebgFo",
@@ -121508,7 +121536,7 @@
     "publishedAt": "2026-12-05T15:00:31Z",
     "thumbnail": "https://i.ytimg.com/vi/QoHpRqebgFo/maxresdefault.jpg",
     "durationSec": 752,
-    "viewCount": 686,
+    "viewCount": 687,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -121526,7 +121554,7 @@
           "jinx",
           "senna"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -121540,7 +121568,7 @@
           "akali",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121555,7 +121583,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "hgRZ6t-GW00",
@@ -121583,7 +121612,7 @@
           "akali",
           "vi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -121597,7 +121626,7 @@
           "vi",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121621,7 +121650,7 @@
     "publishedAt": "2026-12-05T03:00:32Z",
     "thumbnail": "https://i.ytimg.com/vi/h_RnpmdDlio/maxresdefault.jpg",
     "durationSec": 808,
-    "viewCount": 422,
+    "viewCount": 423,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -121639,7 +121668,7 @@
           "teemo",
           "yasuo"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -121653,7 +121682,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121696,7 +121725,7 @@
           "akali",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -121710,7 +121739,7 @@
           "ahri",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121752,7 +121781,7 @@
           "jinx",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -121766,7 +121795,7 @@
           "lux",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121809,7 +121838,7 @@
           "ekko",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -121823,7 +121852,7 @@
           "yasuo",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121921,7 +121950,7 @@
           "ekko",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -121935,7 +121964,7 @@
           "teemo",
           "yasuo"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -121978,7 +122007,7 @@
           "jinx",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -121992,7 +122021,7 @@
           "akali",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -122035,7 +122064,7 @@
           "darius",
           "vi"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -122049,7 +122078,7 @@
           "illaoi",
           "braum"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -122064,7 +122093,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "3xsSZYgW9CI",
@@ -122092,7 +122122,7 @@
           "samira",
           "darius"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -122106,7 +122136,7 @@
           "lux",
           "darius"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -122148,7 +122178,7 @@
           "vi",
           "senna"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       },
       {
         "side": "right",
@@ -122162,7 +122192,7 @@
           "vi",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -122176,7 +122206,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "reG2c5UgUPg",
@@ -122204,7 +122235,7 @@
           "vi",
           "akali"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -122218,7 +122249,7 @@
           "sett",
           "senna"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -122233,7 +122264,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "fy5rniDNS3A",
@@ -122261,7 +122293,7 @@
           "jinx",
           "senna"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -122275,7 +122307,7 @@
           "akali",
           "senna"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -122289,7 +122321,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "88o4t1HDNwE",
@@ -122299,7 +122332,7 @@
     "publishedAt": "2026-12-02T03:00:23Z",
     "thumbnail": "https://i.ytimg.com/vi/88o4t1HDNwE/maxresdefault.jpg",
     "durationSec": 740,
-    "viewCount": 796,
+    "viewCount": 800,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -122356,7 +122389,7 @@
     "publishedAt": "2026-12-01T21:00:02Z",
     "thumbnail": "https://i.ytimg.com/vi/pf_IqY4cPWo/maxresdefault.jpg",
     "durationSec": 720,
-    "viewCount": 136,
+    "viewCount": 137,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -122374,7 +122407,7 @@
           "samira",
           "darius"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -122388,7 +122421,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -122403,7 +122436,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "NkoQWLVfoMo",
@@ -122431,7 +122465,7 @@
           "akali",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -122445,7 +122479,7 @@
           "caitlyn",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -122469,7 +122503,7 @@
     "publishedAt": "2026-12-01T09:00:38Z",
     "thumbnail": "https://i.ytimg.com/vi/yKKGOYPJ6LI/maxresdefault.jpg",
     "durationSec": 717,
-    "viewCount": 585,
+    "viewCount": 587,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -122487,7 +122521,7 @@
           "jinx",
           "samira"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -122501,7 +122535,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -122544,7 +122578,7 @@
           "yasuo",
           "jinx"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -122558,7 +122592,7 @@
           "illaoi",
           "braum"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -122573,7 +122607,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "nQOYpIOaG1k",
@@ -122657,7 +122692,7 @@
           "warwick",
           "senna"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -122671,7 +122706,7 @@
           "darius",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -122686,7 +122721,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "dyLWwXoljSw",
@@ -122771,7 +122807,7 @@
           "warwick",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -122785,7 +122821,7 @@
           "sett",
           "senna"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -122800,7 +122836,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "Usc7XB-Nx6o",
@@ -122810,7 +122847,7 @@
     "publishedAt": "2026-11-29T21:00:18Z",
     "thumbnail": "https://i.ytimg.com/vi/Usc7XB-Nx6o/maxresdefault.jpg",
     "durationSec": 698,
-    "viewCount": 582,
+    "viewCount": 583,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -122828,7 +122865,7 @@
           "akali",
           "senna"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -122842,7 +122879,7 @@
           "ekko",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -122867,7 +122904,7 @@
     "publishedAt": "2026-11-29T15:00:31Z",
     "thumbnail": "https://i.ytimg.com/vi/wfu_UwAZy4M/maxresdefault.jpg",
     "durationSec": 607,
-    "viewCount": 490,
+    "viewCount": 489,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -122885,7 +122922,7 @@
           "vi",
           "thresh"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -122899,7 +122936,7 @@
           "illaoi",
           "braum"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -122914,7 +122951,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "b-0R5zuYVM0",
@@ -122942,7 +122980,7 @@
           "yasuo",
           "jinx"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -122956,7 +122994,7 @@
           "yasuo",
           "lux"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -122998,7 +123036,7 @@
           "caitlyn",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -123012,7 +123050,7 @@
           "jinx",
           "warwick"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -123055,7 +123093,7 @@
           "warwick",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -123069,7 +123107,7 @@
           "samira",
           "darius"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -123112,7 +123150,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -123126,7 +123164,7 @@
           "lux",
           "darius"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -123141,7 +123179,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "I69NtbEf-5Q",
@@ -123169,7 +123208,7 @@
           "teemo",
           "yasuo"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -123183,7 +123222,7 @@
           "braum",
           "darius"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       }
     ],
     "allCharacters": [
@@ -123198,7 +123237,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "LZFUR_Z0QB8",
@@ -123226,7 +123266,7 @@
           "thresh",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -123240,7 +123280,7 @@
           "vi",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -123254,7 +123294,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "a7y8bnqhC5s",
@@ -123264,7 +123305,7 @@
     "publishedAt": "2026-11-27T20:00:26Z",
     "thumbnail": "https://i.ytimg.com/vi/a7y8bnqhC5s/maxresdefault.jpg",
     "durationSec": 734,
-    "viewCount": 805,
+    "viewCount": 806,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -123282,7 +123323,7 @@
           "yasuo",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -123296,7 +123337,7 @@
           "samira",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -123320,7 +123361,7 @@
     "publishedAt": "2026-11-27T14:00:09Z",
     "thumbnail": "https://i.ytimg.com/vi/mfW6-AtwVhM/maxresdefault.jpg",
     "durationSec": 608,
-    "viewCount": 589,
+    "viewCount": 590,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -123338,7 +123379,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -123352,7 +123393,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -123395,7 +123436,7 @@
           "braum",
           "darius"
         ],
-        "fuse": null
+        "fuse": "2x-assist"
       },
       {
         "side": "right",
@@ -123409,7 +123450,7 @@
           "caitlyn",
           "senna"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -123424,7 +123465,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "oq8mBVdyCUo",
@@ -123456,7 +123498,7 @@
           "jinx",
           "akali"
         ],
-        "fuse": null
+        "fuse": "teamfight"
       },
       {
         "side": "right",
@@ -123470,7 +123512,7 @@
           "vi",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -123486,7 +123528,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "WLUaysRdeAM",
@@ -123514,7 +123557,7 @@
           "akali",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -123528,7 +123571,7 @@
           "samira",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -123570,7 +123613,7 @@
           "ekko",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -123584,7 +123627,7 @@
           "lux",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -123626,7 +123669,7 @@
           "senna",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -123640,7 +123683,7 @@
           "darius",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -123683,7 +123726,7 @@
           "samira",
           "vi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -123697,7 +123740,7 @@
           "akali",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -123722,7 +123765,7 @@
     "publishedAt": "2026-11-25T20:00:06Z",
     "thumbnail": "https://i.ytimg.com/vi/ONEKPayNHko/maxresdefault.jpg",
     "durationSec": 881,
-    "viewCount": 596,
+    "viewCount": 597,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -123740,7 +123783,7 @@
           "ekko",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -123754,7 +123797,7 @@
           "senna",
           "warwick"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -123797,7 +123840,7 @@
           "lux",
           "sett"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -123811,7 +123854,7 @@
           "samira",
           "lux"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -123835,7 +123878,7 @@
     "publishedAt": "2026-11-25T08:00:33Z",
     "thumbnail": "https://i.ytimg.com/vi/6aH0KWJx00o/maxresdefault.jpg",
     "durationSec": 765,
-    "viewCount": 546,
+    "viewCount": 547,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -123853,7 +123896,7 @@
           "vi",
           "akali"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -123867,7 +123910,7 @@
           "akali",
           "braum"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -124023,7 +124066,7 @@
           "akali",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -124037,7 +124080,7 @@
           "ekko",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -124080,7 +124123,7 @@
           "ahri",
           "illaoi"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -124094,7 +124137,7 @@
           "akali",
           "ekko"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -124119,7 +124162,7 @@
     "publishedAt": "2026-11-24T02:00:25Z",
     "thumbnail": "https://i.ytimg.com/vi/yKM1cKLZAd4/maxresdefault.jpg",
     "durationSec": 713,
-    "viewCount": 551,
+    "viewCount": 553,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -124137,7 +124180,7 @@
           "akali",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -124151,7 +124194,7 @@
           "yasuo",
           "senna"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       }
     ],
     "allCharacters": [
@@ -124194,7 +124237,7 @@
           "sett",
           "senna"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -124208,7 +124251,7 @@
           "samira",
           "darius"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -124308,7 +124351,7 @@
           "akali",
           "ahri"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -124322,7 +124365,7 @@
           "jinx",
           "samira"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -124337,7 +124380,8 @@
     ],
     "tags": [],
     "parseConfidence": "high",
-    "rawUnparsed": null
+    "rawUnparsed": null,
+    "fusesUnordered": true
   },
   {
     "id": "jQO74qWGh94",
@@ -124347,7 +124391,7 @@
     "publishedAt": "2026-11-23T02:00:31Z",
     "thumbnail": "https://i.ytimg.com/vi/jQO74qWGh94/maxresdefault.jpg",
     "durationSec": 757,
-    "viewCount": 406,
+    "viewCount": 407,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -124365,7 +124409,7 @@
           "vi",
           "akali"
         ],
-        "fuse": null
+        "fuse": "double-down"
       },
       {
         "side": "right",
@@ -124379,7 +124423,7 @@
           "akali",
           "caitlyn"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -124403,7 +124447,7 @@
     "publishedAt": "2026-11-22T20:00:25Z",
     "thumbnail": "https://i.ytimg.com/vi/sYHMQeIw_mw/maxresdefault.jpg",
     "durationSec": 735,
-    "viewCount": 728,
+    "viewCount": 736,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -124421,7 +124465,7 @@
           "yasuo",
           "blitzcrank"
         ],
-        "fuse": null
+        "fuse": "freestyle"
       },
       {
         "side": "right",
@@ -124435,7 +124479,7 @@
           "samira",
           "lux"
         ],
-        "fuse": null
+        "fuse": "double-down"
       }
     ],
     "allCharacters": [
@@ -124460,7 +124504,7 @@
     "publishedAt": "2026-11-22T14:00:14Z",
     "thumbnail": "https://i.ytimg.com/vi/NoBeG27i8TM/maxresdefault.jpg",
     "durationSec": 871,
-    "viewCount": 592,
+    "viewCount": 593,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -124633,7 +124677,7 @@
     "publishedAt": "2026-11-21T20:00:23Z",
     "thumbnail": "https://i.ytimg.com/vi/Z_wptNTHoYg/maxresdefault.jpg",
     "durationSec": 758,
-    "viewCount": 683,
+    "viewCount": 685,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -124988,7 +125032,7 @@
     "publishedAt": "2026-11-20T08:00:18Z",
     "thumbnail": "https://i.ytimg.com/vi/lFKsyO3aMuw/maxresdefault.jpg",
     "durationSec": 705,
-    "viewCount": 1046,
+    "viewCount": 1047,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -125046,7 +125090,7 @@
     "publishedAt": "2026-11-20T02:00:03Z",
     "thumbnail": "https://i.ytimg.com/vi/sMYrWcvlAq4/maxresdefault.jpg",
     "durationSec": 833,
-    "viewCount": 609,
+    "viewCount": 610,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -125217,7 +125261,7 @@
     "publishedAt": "2026-11-19T08:00:04Z",
     "thumbnail": "https://i.ytimg.com/vi/fYkAg9EBivE/maxresdefault.jpg",
     "durationSec": 582,
-    "viewCount": 458,
+    "viewCount": 459,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -125274,7 +125318,7 @@
     "publishedAt": "2026-11-19T02:00:15Z",
     "thumbnail": "https://i.ytimg.com/vi/qRV9ybtC4EA/maxresdefault.jpg",
     "durationSec": 757,
-    "viewCount": 463,
+    "viewCount": 464,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -125730,7 +125774,7 @@
     "publishedAt": "2026-11-17T02:00:03Z",
     "thumbnail": "https://i.ytimg.com/vi/MgCJMCFq7kE/maxresdefault.jpg",
     "durationSec": 676,
-    "viewCount": 2443,
+    "viewCount": 2447,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -126812,7 +126856,7 @@
     "publishedAt": "2026-11-12T08:00:03Z",
     "thumbnail": "https://i.ytimg.com/vi/sWyIkrpA_rw/maxresdefault.jpg",
     "durationSec": 885,
-    "viewCount": 518,
+    "viewCount": 519,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -127444,7 +127488,7 @@
     "publishedAt": "2026-11-09T14:00:05Z",
     "thumbnail": "https://i.ytimg.com/vi/9e81XzX6TQo/maxresdefault.jpg",
     "durationSec": 836,
-    "viewCount": 313,
+    "viewCount": 314,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -128319,7 +128363,7 @@
     "publishedAt": "2026-11-06T08:00:27Z",
     "thumbnail": "https://i.ytimg.com/vi/B4nJ6XIdqzA/maxresdefault.jpg",
     "durationSec": 764,
-    "viewCount": 724,
+    "viewCount": 726,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -128376,7 +128420,7 @@
     "publishedAt": "2026-11-06T02:00:21Z",
     "thumbnail": "https://i.ytimg.com/vi/cukJQNWOq60/maxresdefault.jpg",
     "durationSec": 624,
-    "viewCount": 1190,
+    "viewCount": 1191,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -128433,7 +128477,7 @@
     "publishedAt": "2026-11-05T20:00:15Z",
     "thumbnail": "https://i.ytimg.com/vi/1-U_joDjnIU/maxresdefault.jpg",
     "durationSec": 673,
-    "viewCount": 464,
+    "viewCount": 465,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -128834,7 +128878,7 @@
     "publishedAt": "2026-11-04T02:00:07Z",
     "thumbnail": "https://i.ytimg.com/vi/ZLBXZowLAyo/maxresdefault.jpg",
     "durationSec": 781,
-    "viewCount": 1225,
+    "viewCount": 1226,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -128891,7 +128935,7 @@
     "publishedAt": "2026-11-03T20:00:01Z",
     "thumbnail": "https://i.ytimg.com/vi/AajXIpdypJo/maxresdefault.jpg",
     "durationSec": 753,
-    "viewCount": 2087,
+    "viewCount": 2090,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -128947,7 +128991,7 @@
     "publishedAt": "2026-11-03T14:00:07Z",
     "thumbnail": "https://i.ytimg.com/vi/K4fAbAk2hS0/maxresdefault.jpg",
     "durationSec": 737,
-    "viewCount": 397,
+    "viewCount": 399,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -129003,7 +129047,7 @@
     "publishedAt": "2026-11-03T08:00:02Z",
     "thumbnail": "https://i.ytimg.com/vi/DfdyiJ8gTg8/maxresdefault.jpg",
     "durationSec": 757,
-    "viewCount": 776,
+    "viewCount": 778,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -129404,7 +129448,7 @@
     "publishedAt": "2026-11-01T14:00:21Z",
     "thumbnail": "https://i.ytimg.com/vi/IbB9IC0Vgyc/maxresdefault.jpg",
     "durationSec": 740,
-    "viewCount": 2887,
+    "viewCount": 2888,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -129461,7 +129505,7 @@
     "publishedAt": "2026-11-01T08:00:11Z",
     "thumbnail": "https://i.ytimg.com/vi/qua9rNHOSDs/maxresdefault.jpg",
     "durationSec": 782,
-    "viewCount": 2393,
+    "viewCount": 2396,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -130098,7 +130142,7 @@
     "publishedAt": "2026-10-29T14:00:28Z",
     "thumbnail": "https://i.ytimg.com/vi/8WysTpMow-o/maxresdefault.jpg",
     "durationSec": 902,
-    "viewCount": 4443,
+    "viewCount": 4444,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -130382,7 +130426,7 @@
     "publishedAt": "2026-10-28T08:00:14Z",
     "thumbnail": "https://i.ytimg.com/vi/wHTbamTx_L8/maxresdefault.jpg",
     "durationSec": 549,
-    "viewCount": 3151,
+    "viewCount": 3152,
     "season": 1,
     "patch": "2026-10-27",
     "patchVersion": "1.3.3",
@@ -130553,7 +130597,7 @@
     "publishedAt": "2026-10-27T20:00:33Z",
     "thumbnail": "https://i.ytimg.com/vi/HI-Y5arYGbg/maxresdefault.jpg",
     "durationSec": 644,
-    "viewCount": 587,
+    "viewCount": 586,
     "season": 1,
     "patch": "2026-09-08",
     "patchVersion": "1.3.3",
@@ -130610,7 +130654,7 @@
     "publishedAt": "2026-10-27T17:00:12Z",
     "thumbnail": "https://i.ytimg.com/vi/e5JSLOh9vXw/maxresdefault.jpg",
     "durationSec": 961,
-    "viewCount": 723,
+    "viewCount": 724,
     "season": 1,
     "patch": "2026-09-08",
     "patchVersion": "1.3.3",
@@ -130668,7 +130712,7 @@
     "publishedAt": "2026-10-27T14:00:10Z",
     "thumbnail": "https://i.ytimg.com/vi/v4ZhTYrm5sM/maxresdefault.jpg",
     "durationSec": 643,
-    "viewCount": 341,
+    "viewCount": 342,
     "season": 1,
     "patch": "2026-09-08",
     "patchVersion": "1.3.3",
@@ -132092,7 +132136,7 @@
     "publishedAt": "2026-10-21T19:00:19Z",
     "thumbnail": "https://i.ytimg.com/vi/Xy7-kw2kZ20/maxresdefault.jpg",
     "durationSec": 666,
-    "viewCount": 217,
+    "viewCount": 218,
     "season": 1,
     "patch": "2026-09-08",
     "patchVersion": "1.3.1",
@@ -132150,7 +132194,7 @@
     "publishedAt": "2026-10-21T13:00:27Z",
     "thumbnail": "https://i.ytimg.com/vi/5t5l7szNrfA/maxresdefault.jpg",
     "durationSec": 533,
-    "viewCount": 357,
+    "viewCount": 358,
     "season": 1,
     "patch": "2026-09-08",
     "patchVersion": "1.3.1",
@@ -132780,7 +132824,7 @@
     "publishedAt": "2026-10-18T19:00:16Z",
     "thumbnail": "https://i.ytimg.com/vi/hhVMt3Jms4g/maxresdefault.jpg",
     "durationSec": 603,
-    "viewCount": 1749,
+    "viewCount": 1750,
     "season": 1,
     "patch": "2026-09-08",
     "patchVersion": "1.3.1",
@@ -139240,7 +139284,7 @@
     "publishedAt": "2026-09-20T19:00:01Z",
     "thumbnail": "https://i.ytimg.com/vi/_J4W-meZSoM/maxresdefault.jpg",
     "durationSec": 680,
-    "viewCount": 230,
+    "viewCount": 231,
     "season": 1,
     "patch": "2026-09-08",
     "patchVersion": "1.3.1",
@@ -142791,7 +142835,7 @@
     "publishedAt": "2026-09-06T11:33:09Z",
     "thumbnail": "https://i.ytimg.com/vi/piDtvppg0Yk/maxresdefault.jpg",
     "durationSec": 690,
-    "viewCount": 106,
+    "viewCount": 107,
     "season": 1,
     "patch": "2026-07-23",
     "patchVersion": "1.2.5",
@@ -152161,7 +152205,7 @@
     "publishedAt": "2026-08-02T11:00:30Z",
     "thumbnail": "https://i.ytimg.com/vi/YiPQ1LK_JK8/maxresdefault.jpg",
     "durationSec": 858,
-    "viewCount": 109,
+    "viewCount": 111,
     "season": 1,
     "patch": "2026-07-23",
     "patchVersion": "1.2.5",
@@ -153370,7 +153414,7 @@
     "publishedAt": "2026-07-30T20:00:39Z",
     "thumbnail": "https://i.ytimg.com/vi/17mhy6zV8_g/maxresdefault.jpg",
     "durationSec": 628,
-    "viewCount": 105,
+    "viewCount": 106,
     "season": 1,
     "patch": "2026-07-23",
     "patchVersion": "1.2.5",
@@ -153544,7 +153588,7 @@
     "publishedAt": "2026-07-30T11:00:28Z",
     "thumbnail": "https://i.ytimg.com/vi/wenwVF8L0vc/maxresdefault.jpg",
     "durationSec": 827,
-    "viewCount": 88,
+    "viewCount": 90,
     "season": 1,
     "patch": "2026-07-23",
     "patchVersion": "1.2.5",
@@ -154760,7 +154804,7 @@
     "publishedAt": "2026-07-27T20:00:26Z",
     "thumbnail": "https://i.ytimg.com/vi/CWiZuiPvoaI/maxresdefault.jpg",
     "durationSec": 765,
-    "viewCount": 367,
+    "viewCount": 368,
     "season": 1,
     "patch": "2026-07-23",
     "patchVersion": "1.2.5",
@@ -155849,7 +155893,7 @@
     "publishedAt": "2026-07-25T14:00:13Z",
     "thumbnail": "https://i.ytimg.com/vi/4FW-Ml2aEFI/maxresdefault.jpg",
     "durationSec": 685,
-    "viewCount": 127,
+    "viewCount": 128,
     "season": 1,
     "patch": "2026-07-23",
     "patchVersion": "1.2.5",
@@ -159807,7 +159851,7 @@
     "publishedAt": "2026-07-17T09:04:35Z",
     "thumbnail": "https://i.ytimg.com/vi/HkhvNoNHhB4/maxresdefault.jpg",
     "durationSec": 689,
-    "viewCount": 49,
+    "viewCount": 50,
     "season": 1,
     "patch": "2026-06-09",
     "patchVersion": "1.2.3",
@@ -161639,7 +161683,7 @@
     "publishedAt": "2026-07-12T21:00:34Z",
     "thumbnail": "https://i.ytimg.com/vi/8p26Xarna9Q/maxresdefault.jpg",
     "durationSec": 702,
-    "viewCount": 140,
+    "viewCount": 142,
     "season": 1,
     "patch": "2026-06-09",
     "patchVersion": "1.2.3",
@@ -162500,7 +162544,7 @@
     "publishedAt": "2026-07-10T18:30:20Z",
     "thumbnail": "https://i.ytimg.com/vi/42EifIc5aLI/maxresdefault.jpg",
     "durationSec": 769,
-    "viewCount": 98,
+    "viewCount": 100,
     "season": 1,
     "patch": "2026-06-09",
     "patchVersion": "1.2.3",
@@ -163821,7 +163865,7 @@
     "publishedAt": "2026-07-07T17:00:32Z",
     "thumbnail": "https://i.ytimg.com/vi/Wv62LIYxMlQ/maxresdefault.jpg",
     "durationSec": 639,
-    "viewCount": 86,
+    "viewCount": 87,
     "season": 1,
     "patch": "2026-06-09",
     "patchVersion": "1.2.3",
@@ -167187,7 +167231,7 @@
     "publishedAt": "2026-06-29T18:00:19Z",
     "thumbnail": "https://i.ytimg.com/vi/sWxBKj8jUM4/maxresdefault.jpg",
     "durationSec": 740,
-    "viewCount": 79,
+    "viewCount": 80,
     "season": 1,
     "patch": "2026-06-09",
     "patchVersion": "1.2.3",
@@ -167638,7 +167682,7 @@
     "publishedAt": "2026-06-28T19:00:35Z",
     "thumbnail": "https://i.ytimg.com/vi/6LCHuQ3dloE/maxresdefault.jpg",
     "durationSec": 789,
-    "viewCount": 88,
+    "viewCount": 87,
     "season": 1,
     "patch": "2026-06-09",
     "patchVersion": "1.2.3",
@@ -170331,7 +170375,7 @@
     "publishedAt": "2026-06-22T00:00:19Z",
     "thumbnail": "https://i.ytimg.com/vi/hxHb9td92uc/maxresdefault.jpg",
     "durationSec": 733,
-    "viewCount": 564,
+    "viewCount": 563,
     "season": 1,
     "patch": "2026-06-09",
     "patchVersion": "1.2.3",
@@ -177496,7 +177540,7 @@
     "publishedAt": "2026-06-09T23:00:15Z",
     "thumbnail": "https://i.ytimg.com/vi/41lfZilAfEQ/maxresdefault.jpg",
     "durationSec": 735,
-    "viewCount": 3624,
+    "viewCount": 3625,
     "season": 1,
     "patch": "2026-06-09",
     "patchVersion": "1.2.3",
@@ -182974,7 +183018,7 @@
     "publishedAt": "2026-05-28T16:00:18Z",
     "thumbnail": "https://i.ytimg.com/vi/RZIFRkJs2eo/maxresdefault.jpg",
     "durationSec": 813,
-    "viewCount": 1504,
+    "viewCount": 1505,
     "season": 1,
     "patch": "2026-05-12",
     "patchVersion": "1.2.1",
@@ -183493,7 +183537,7 @@
     "publishedAt": "2026-05-27T10:00:26Z",
     "thumbnail": "https://i.ytimg.com/vi/Zuph8o1toic/maxresdefault.jpg",
     "durationSec": 623,
-    "viewCount": 194,
+    "viewCount": 195,
     "season": 1,
     "patch": "2026-05-12",
     "patchVersion": "1.2.1",
@@ -184063,7 +184107,7 @@
     "publishedAt": "2026-05-26T03:00:24Z",
     "thumbnail": "https://i.ytimg.com/vi/pSNyxQGuS9I/maxresdefault.jpg",
     "durationSec": 482,
-    "viewCount": 316,
+    "viewCount": 317,
     "season": 1,
     "patch": "2026-05-12",
     "patchVersion": "1.2.1",
@@ -187929,7 +187973,7 @@
     "publishedAt": "2026-05-17T04:00:01Z",
     "thumbnail": "https://i.ytimg.com/vi/acf5RrNJjsQ/maxresdefault.jpg",
     "durationSec": 852,
-    "viewCount": 124,
+    "viewCount": 125,
     "season": 1,
     "patch": "2026-05-12",
     "patchVersion": "1.2.1",
@@ -198863,7 +198907,7 @@
     "publishedAt": "2026-04-24T02:00:39Z",
     "thumbnail": "https://i.ytimg.com/vi/livrRbbGbuE/maxresdefault.jpg",
     "durationSec": 522,
-    "viewCount": 329,
+    "viewCount": 330,
     "season": 1,
     "patch": "2026-04-07",
     "patchVersion": "1.1.5",
@@ -287284,7 +287328,7 @@
     "publishedAt": "2026-06-28T21:50:00Z",
     "thumbnail": "https://i.ytimg.com/vi/zxRvkDeYL8w/maxresdefault.jpg",
     "durationSec": 2526,
-    "viewCount": 46346,
+    "viewCount": 46349,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -287540,7 +287584,7 @@
     "publishedAt": "2026-06-28T19:40:50Z",
     "thumbnail": "https://i.ytimg.com/vi/f2KZcuecUe0/maxresdefault.jpg",
     "durationSec": 605,
-    "viewCount": 2253,
+    "viewCount": 2255,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",
@@ -287605,7 +287649,7 @@
     "publishedAt": "2026-06-28T19:20:16Z",
     "thumbnail": "https://i.ytimg.com/vi/2klXAMVlhAc/maxresdefault.jpg",
     "durationSec": 705,
-    "viewCount": 2062,
+    "viewCount": 2064,
     "season": 1,
     "patch": null,
     "patchVersion": "1.2.3",

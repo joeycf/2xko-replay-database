@@ -8,7 +8,7 @@
       "S0": 1942,
       "S1": 4978
     },
-    "withFuse": 7069
+    "withFuse": 7178
   },
   "characterUsage": {
     "ahri": 2931,
@@ -17636,12 +17636,12 @@
     }
   },
   "fuseUsage": {
-    "2x-assist": 2645,
-    "double-down": 2562,
-    "freestyle": 8688,
-    "juggernaut": 100,
+    "2x-assist": 2667,
+    "double-down": 2621,
+    "freestyle": 8820,
+    "juggernaut": 103,
     "sidekick": 12,
-    "teamfight": 131
+    "teamfight": 133
   },
   "fuseByPatch": {
     "Beta": {
@@ -17660,12 +17660,12 @@
       "sidekick": 3
     },
     "S1": {
-      "2x-assist": 1171,
-      "double-down": 1162,
-      "freestyle": 7114,
-      "juggernaut": 67,
+      "2x-assist": 1193,
+      "double-down": 1221,
+      "freestyle": 7246,
+      "juggernaut": 70,
       "sidekick": 7,
-      "teamfight": 129
+      "teamfight": 131
     }
   }
 }
