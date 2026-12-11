@@ -1,25 +1,25 @@
 # 2XKO replay parse report
 
-_Generated 2026-12-11T03:38:44.140Z._
+_Generated 2026-12-11T23:34:16.456Z._
 
 ## Summary
-- Total videos: **7222**
-- High confidence: **7191**  ·  Low confidence: **21**  ·  Manual (hand-authored): **10**
+- Total videos: **7229**
+- High confidence: **7198**  ·  Low confidence: **21**  ·  Manual (hand-authored): **10**
 - Newly discovered players (auto-added to `players.json`): **0**
-- Fill rates — season: **95.8%** · patchVersion: **95.6%** · patch label: **19.9%** · fuse: **99.4%**
+- Fill rates — season: **95.8%** · patchVersion: **95.6%** · patch label: **19.9%** · fuse: **99.3%**
 - Season derivation (date-authoritative) — boundary-graced: **6** · stale description labels overridden: **646**
 
 ## Records by source
 
 | source | records | mode |
 |---|---|---|
-| `bestReplays` | 2900 | fetched |
-| `highLevel` | 2086 | fetched |
+| `bestReplays` | 2904 | fetched |
+| `highLevel` | 2089 | fetched |
 | `proReplays` | 1317 | carried (frozen) |
 | `replayTheater` | 888 | carried (pull found no new tournament entries) |
 | `evoEvents` | 21 | fetched |
 | `manual` | 10 | hand-authored |
-| **Σ** | **7222** | |
+| **Σ** | **7229** | |
 
 ## Frozen channels (1)
 _Not fetched. Their committed records are carried forward and still receive fuse detections and `overrides.json` verdicts. Pruning one requires editing `frozen.records` in `scripts/channels.ts`._
@@ -37,7 +37,7 @@ _Fetched by the daily cron since 2026-09-02, and **add-only**: a committed recor
 |---|---|---|---|---|---|---|---|
 | `replayTheater` | 888 | 888 | carried (pull found nothing tagged) | — | — | — | 2026-07-31 |
 
-_The pull ran and found no new tournament entries, so the committed catalogue was carried unchanged. The cursor did not move: the catalogue has taken no new 2XKO entry since the last pull — quieter still, and equally ordinary._
+_The pull ran and found no new tournament entries, so the committed catalogue was carried unchanged. The cursor still advanced — a quiet day is the ordinary case here, not a failed one._
 
 ## Replay Theater cross-check
 
