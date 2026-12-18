@@ -79539,5 +79539,599 @@
   "status": "ok",
   "era": "s1",
   "detectedAt": "2026-12-11"
+ },
+ "T2zkWusEw4Q": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 0,
+   "right": 2
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "t0PlFK3N3Dk": {
+  "left": "double-down",
+  "right": "double-down",
+  "score": {
+   "left": 7,
+   "right": 21
+  },
+  "status": "low",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "rtgj00U-4XE": {
+  "left": "freestyle",
+  "right": "double-down",
+  "score": {
+   "left": 0,
+   "right": 10
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "DkAKGAAIlqY": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 0,
+   "right": 0
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "zGPLA7sP1JA": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 72,
+   "right": 61
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "YPju3Wn7qMQ": {
+  "left": "double-down",
+  "right": "2x-assist",
+  "score": {
+   "left": 25,
+   "right": 29
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "haYR2O47gUI": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 6,
+   "right": 13
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "kMhDVIRyoMI": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 2,
+   "right": 14
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "kTMXY0brOnQ": {
+  "left": "freestyle",
+  "right": "2x-assist",
+  "score": {
+   "left": 17,
+   "right": 39
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "heUgUqXqR4U": {
+  "left": "double-down",
+  "right": "2x-assist",
+  "score": {
+   "left": 0,
+   "right": 6
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "_FDcw8LhcPs": {
+  "left": "2x-assist",
+  "right": "double-down",
+  "score": {
+   "left": 13,
+   "right": 11
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "5YfgfZqEwEM": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 2,
+   "right": 6
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "Fh7_Oo5JyC8": {
+  "left": "2x-assist",
+  "right": "freestyle",
+  "score": {
+   "left": 10,
+   "right": 9
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "9j3Zs_u8LGU": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 0,
+   "right": 29
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "PdOYEtX1DuE": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 24,
+   "right": 62
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "bHWOj9kBpwM": {
+  "left": "freestyle",
+  "right": "double-down",
+  "score": {
+   "left": 0,
+   "right": 4
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "HhhH82JfOeM": {
+  "left": "freestyle",
+  "right": "double-down",
+  "score": {
+   "left": 5,
+   "right": 8
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "uJgrDnlNrQE": {
+  "left": "double-down",
+  "right": "double-down",
+  "score": {
+   "left": 0,
+   "right": 16
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "Tf90orYVC9Y": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 25,
+   "right": 10
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "F_C98K9895c": {
+  "left": "freestyle",
+  "right": "double-down",
+  "score": {
+   "left": 1,
+   "right": 9
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "Kc5aTpxqJMg": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 7,
+   "right": 22
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "iAs21qpeV60": {
+  "left": "double-down",
+  "right": "2x-assist",
+  "score": {
+   "left": 1,
+   "right": 24
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "Xf32pnMFHJE": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 11,
+   "right": 11
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "iuGW_AXl9pI": {
+  "left": "freestyle",
+  "right": "2x-assist",
+  "score": {
+   "left": 1,
+   "right": 52
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "fbmHIagcwjQ": {
+  "left": "double-down",
+  "right": "double-down",
+  "score": {
+   "left": 13,
+   "right": 27
+  },
+  "status": "low",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "haK2eR-JBUE": {
+  "left": "2x-assist",
+  "right": "double-down",
+  "score": {
+   "left": 51,
+   "right": 38
+  },
+  "status": "low",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "kfklf6T0fcc": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 16,
+   "right": 13
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "qXBAxNTemqs": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 18,
+   "right": 18
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "xDio3bpfiD0": {
+  "left": "2x-assist",
+  "right": "freestyle",
+  "score": {
+   "left": 4,
+   "right": 43
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "23jjDKnAvRg": {
+  "left": "freestyle",
+  "right": "double-down",
+  "score": {
+   "left": 7,
+   "right": 27
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "8LEEKSi_2Dg": {
+  "left": "freestyle",
+  "right": "double-down",
+  "score": {
+   "left": 0,
+   "right": 33
+  },
+  "status": "low",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "hm6aTxYk5Ao": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 2,
+   "right": 0
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "zp5kNfsVlow": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 1,
+   "right": 0
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "Gyyr_c8FoGk": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 0,
+   "right": 37
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "YZ50ldEze30": {
+  "left": "2x-assist",
+  "right": "freestyle",
+  "score": {
+   "left": 11,
+   "right": 9
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "XK1_URKMTmY": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 19,
+   "right": 73
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "eLpIB2gc9Y0": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 0,
+   "right": 0
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "Eeun5TrUrjE": {
+  "left": "double-down",
+  "right": "2x-assist",
+  "score": {
+   "left": 0,
+   "right": 24
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "jm872K-fi80": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 5,
+   "right": 50
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "bU07Nj4audk": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 25,
+   "right": 14
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "XNmgZ7iTXKw": {
+  "left": "double-down",
+  "right": "double-down",
+  "score": {
+   "left": 0,
+   "right": 29
+  },
+  "status": "low",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "CUtNtk9xbJk": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 9,
+   "right": 40
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "BIhUNlXN1Q8": {
+  "left": "freestyle",
+  "right": "2x-assist",
+  "score": {
+   "left": 12,
+   "right": 51
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "rK9BPdaIXbU": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 1,
+   "right": 13
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "v4-uwVKSnEI": {
+  "left": "double-down",
+  "right": "2x-assist",
+  "score": {
+   "left": 1,
+   "right": 54
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "EFJG82cZ1uM": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 14,
+   "right": 19
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "WHtmFG-bgvs": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 0,
+   "right": 13
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "Y4b0CAc72rs": {
+  "left": "freestyle",
+  "right": "double-down",
+  "score": {
+   "left": 24,
+   "right": 10
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "ytpW4AVaWiU": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 11,
+   "right": 16
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "RLWrnorR3_Y": {
+  "left": "2x-assist",
+  "right": "freestyle",
+  "score": {
+   "left": 24,
+   "right": 11
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "wM5S0k-tyoY": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 8,
+   "right": 41
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "EWIOjbJzij0": {
+  "left": "freestyle",
+  "right": "freestyle",
+  "score": {
+   "left": 31,
+   "right": 53
+  },
+  "status": "ok",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "lPDwfwV4sFw": {
+  "left": "double-down",
+  "right": "freestyle",
+  "score": {
+   "left": 11,
+   "right": 35
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
+ },
+ "Ud0YZDPXdX4": {
+  "left": "2x-assist",
+  "right": "freestyle",
+  "score": {
+   "left": 17,
+   "right": 53
+  },
+  "status": "ok-unordered",
+  "era": "s1",
+  "detectedAt": "2026-12-18"
  }
 }
