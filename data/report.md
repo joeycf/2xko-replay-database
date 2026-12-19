@@ -1,25 +1,25 @@
 # 2XKO replay parse report
 
-_Generated 2026-12-18T17:29:19.509Z._
+_Generated 2026-12-19T12:12:29.892Z._
 
 ## Summary
-- Total videos: **7276**
-- High confidence: **7245**  ·  Low confidence: **21**  ·  Manual (hand-authored): **10**
+- Total videos: **7281**
+- High confidence: **7249**  ·  Low confidence: **22**  ·  Manual (hand-authored): **10**
 - Newly discovered players (auto-added to `players.json`): **0**
-- Fill rates — season: **95.8%** · patchVersion: **95.7%** · patch label: **20.2%** · fuse: **99.3%**
+- Fill rates — season: **95.9%** · patchVersion: **95.7%** · patch label: **20.2%** · fuse: **99.3%**
 - Season derivation (date-authoritative) — boundary-graced: **6** · stale description labels overridden: **646**
 
 ## Records by source
 
 | source | records | mode |
 |---|---|---|
-| `bestReplays` | 2931 | fetched |
-| `highLevel` | 2109 | fetched |
+| `bestReplays` | 2934 | fetched |
+| `highLevel` | 2111 | fetched |
 | `proReplays` | 1317 | carried (frozen) |
 | `replayTheater` | 888 | carried (pull found no new tournament entries) |
 | `evoEvents` | 21 | fetched |
 | `manual` | 10 | hand-authored |
-| **Σ** | **7276** | |
+| **Σ** | **7281** | |
 
 ## Frozen channels (1)
 _Not fetched. Their committed records are carried forward and still receive fuse detections and `overrides.json` verdicts. Pruning one requires editing `frozen.records` in `scripts/channels.ts`._
@@ -37,7 +37,7 @@ _Fetched by the daily cron since 2026-09-02, and **add-only**: a committed recor
 |---|---|---|---|---|---|---|---|
 | `replayTheater` | 888 | 888 | carried (pull found nothing tagged) | — | — | — | 2026-07-31 |
 
-_The pull ran and found no new tournament entries, so the committed catalogue was carried unchanged. The cursor did not move: the catalogue has taken no new 2XKO entry since the last pull — quieter still, and equally ordinary._
+_The pull ran and found no new tournament entries, so the committed catalogue was carried unchanged. The cursor still advanced — a quiet day is the ordinary case here, not a failed one._
 
 ## Replay Theater cross-check
 
@@ -92,9 +92,10 @@ _Hand-authored in `data/manual-videos.json` — never parse failures. Entries wi
 | `d075s3HPm_0` | Frosty Faustings 2026 | Losers Final |  |
 | `bSJgmmHctq8` | Frosty Faustings 2026 | Grand Final |  |
 
-## Low-confidence records (21)
+## Low-confidence records (22)
 | id | channel | reason | raw title |
 |---|---|---|---|
+| `Dli6kXC_72E` | highLevel | team left: 1 character(s) (expected 2) | 2XKO ▰ Dapper Dinosaur ( Warwick ) vs 1544C (Ekko / Blitzcrank) ▰ High Level Gameplay |
 | `PXveYFoT3Ww` | highLevel | team left: 1 character(s) (expected 2) | 2XKO ▰ Dapper Dinosaur (Warwick / ) vs Trinki (Vi / Senna) ▰ High Level Gameplay |
 | `vU5z6MGmFkA` | highLevel | team right: 1 character(s) (expected 2) | 2XKO ▰ Windzero (Lux / Darius) vs ShadowX (Vi ) ▰ High Level Gameplay |
 | `Mdu9SfwlULk` | highLevel | team right: 1 character(s) (expected 2) | 2XKO ▰ Windzero (Thresh / Blitzcrank) vs Dapper Dinosaur ( Warwick ) ▰ High Level Gameplay |
