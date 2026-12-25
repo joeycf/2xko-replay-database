@@ -1,25 +1,25 @@
 # 2XKO replay parse report
 
-_Generated 2026-12-24T13:57:02.756Z._
+_Generated 2026-12-25T13:50:37.544Z._
 
 ## Summary
-- Total videos: **7316**
-- High confidence: **7282**  ·  Low confidence: **24**  ·  Manual (hand-authored): **10**
+- Total videos: **7323**
+- High confidence: **7288**  ·  Low confidence: **25**  ·  Manual (hand-authored): **10**
 - Newly discovered players (auto-added to `players.json`): **0**
-- Fill rates — season: **95.9%** · patchVersion: **95.7%** · patch label: **20.4%** · fuse: **98.8%**
+- Fill rates — season: **95.9%** · patchVersion: **95.7%** · patch label: **20.4%** · fuse: **98.7%**
 - Season derivation (date-authoritative) — boundary-graced: **6** · stale description labels overridden: **646**
 
 ## Records by source
 
 | source | records | mode |
 |---|---|---|
-| `bestReplays` | 2954 | fetched |
-| `highLevel` | 2126 | fetched |
+| `bestReplays` | 2958 | fetched |
+| `highLevel` | 2129 | fetched |
 | `proReplays` | 1317 | carried (frozen) |
 | `replayTheater` | 888 | carried (pull found no new tournament entries) |
 | `evoEvents` | 21 | fetched |
 | `manual` | 10 | hand-authored |
-| **Σ** | **7316** | |
+| **Σ** | **7323** | |
 
 ## Frozen channels (1)
 _Not fetched. Their committed records are carried forward and still receive fuse detections and `overrides.json` verdicts. Pruning one requires editing `frozen.records` in `scripts/channels.ts`._
@@ -92,9 +92,10 @@ _Hand-authored in `data/manual-videos.json` — never parse failures. Entries wi
 | `d075s3HPm_0` | Frosty Faustings 2026 | Losers Final |  |
 | `bSJgmmHctq8` | Frosty Faustings 2026 | Grand Final |  |
 
-## Low-confidence records (24)
+## Low-confidence records (25)
 | id | channel | reason | raw title |
 |---|---|---|---|
+| `TqEz18V0-B8` | highLevel | team left: 1 character(s) (expected 2) | 2XKO ▰ Dapper Dinosaur (Warwick) vs Trinki (Senna / Vi) ▰ High Level Gameplay |
 | `f0U8bvdrkPo` | highLevel | team left: 1 character(s) (expected 2) | 2XKO ▰ Quainty ( Blitzcrank ) vs Jordana (Teemo / Yasuo) ▰ High Level Gameplay |
 | `hbPOOiLllwE` | highLevel | team right: 1 character(s) (expected 2) | 2XKO ▰ Dragon (Thresh / Blitzcrank) vs Quainty (Yasuo ) ▰ High Level Gameplay |
 | `Dli6kXC_72E` | highLevel | team left: 1 character(s) (expected 2) | 2XKO ▰ Dapper Dinosaur ( Warwick ) vs 1544C (Ekko / Blitzcrank) ▰ High Level Gameplay |
