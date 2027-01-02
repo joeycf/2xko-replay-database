@@ -1,25 +1,25 @@
 # 2XKO replay parse report
 
-_Generated 2027-01-01T15:00:28.277Z._
+_Generated 2027-01-02T13:47:14.973Z._
 
 ## Summary
-- Total videos: **7367**
-- High confidence: **7331**  ·  Low confidence: **26**  ·  Manual (hand-authored): **10**
+- Total videos: **7374**
+- High confidence: **7338**  ·  Low confidence: **26**  ·  Manual (hand-authored): **10**
 - Newly discovered players (auto-added to `players.json`): **0**
-- Fill rates — season: **95.9%** · patchVersion: **95.7%** · patch label: **20.6%** · fuse: **99.1%**
+- Fill rates — season: **95.9%** · patchVersion: **95.7%** · patch label: **20.6%** · fuse: **99.0%**
 - Season derivation (date-authoritative) — boundary-graced: **6** · stale description labels overridden: **646**
 
 ## Records by source
 
 | source | records | mode |
 |---|---|---|
-| `bestReplays` | 2982 | fetched |
-| `highLevel` | 2149 | fetched |
+| `bestReplays` | 2986 | fetched |
+| `highLevel` | 2152 | fetched |
 | `proReplays` | 1317 | carried (frozen) |
 | `replayTheater` | 888 | carried (pull found no new tournament entries) |
 | `evoEvents` | 21 | fetched |
 | `manual` | 10 | hand-authored |
-| **Σ** | **7367** | |
+| **Σ** | **7374** | |
 
 ## Frozen channels (1)
 _Not fetched. Their committed records are carried forward and still receive fuse detections and `overrides.json` verdicts. Pruning one requires editing `frozen.records` in `scripts/channels.ts`._
